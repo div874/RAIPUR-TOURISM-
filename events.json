@@ -16,8 +16,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-09T05:51:22Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-12-02T17:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-12-02T23:54:57Z"
     },
     {
         "id": "evt_themanifestationretreatraipur_sat05dec20",
@@ -36,8 +36,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-19T20:23:37Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-11-30T05:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-11-30T11:54:57Z"
     },
     {
         "id": "evt_itsathegreatraipurvelo2026_sun06dec20",
@@ -56,8 +56,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-06T16:41:24Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-11-30T05:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-11-30T11:54:57Z"
     },
     {
         "id": "evt_hirathegreatchhattisgarhrun2026_sun20dec20",
@@ -76,8 +76,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-06T16:41:24Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-12-02T17:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-12-02T23:54:57Z"
     },
     {
         "id": "evt_thegreatchhattisgarhrun2026_sun20dec20",
@@ -96,8 +96,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-25T08:04:05Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-12-02T17:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-12-02T23:54:57Z"
     },
     {
         "id": "evt_chhattisgarhcomedytourftvivekvid_sun20dec20",
@@ -116,8 +116,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-18T20:19:37Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-12-02T17:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-12-02T23:54:57Z"
     },
     {
         "id": "evt_raipurcomedyfestival_sun20dec20",
@@ -136,8 +136,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-12-02T17:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-12-02T23:54:57Z"
     },
     {
         "id": "evt_18thsikhpremierleague2026_fri04dec20",
@@ -156,8 +156,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-14T10:02:00Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-11-30T05:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-11-30T11:54:57Z"
     },
     {
         "id": "evt_imaaratexpo_wed16dec20",
@@ -176,8 +176,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-24T13:29:46Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-12-02T17:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-12-02T23:54:57Z"
     },
     {
         "id": "evt_sevenvowsaholisticweddingexhibit_thu24dec20",
@@ -196,28 +196,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-12-02T17:36:47Z"
-    },
-    {
-        "id": "evt_aiagentampautomationworkshopbyla_sun29nov20",
-        "title": "Ai Agent &amp; Automation Workshop by Lakshit Sethiya",
-        "date": "Sun, 29 Nov 2026",
-        "time": "Evening onwards",
-        "venue": "Venue To Be Announced",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy80ZDE0MjM1MC1lODI3LTExZjEtODA5NC1lNzdmM2Y4YzZiNjQtcmltZy13MTIwMC1oNjAwLWRjZjhmOGY4LWdtaXIuanBnP3Y9MTc5NTUzOTA5MQ.avif",
-        "link": "https://allevents.in/raipur/ai-agent-and-automation-workshop-by-lakshit-sethiya/3900031064657644",
-        "category": "Culture",
-        "tag": "week",
-        "description": "Live event at Venue To Be Announced: 'Ai Agent &amp; Automation Workshop by Lakshit Sethiya'. Get tickets directly on AllEvents.",
-        "verification_status": "UPDATED",
-        "freshness_tier": "HIGH",
-        "check_interval_hours": 2,
-        "first_seen_at": "2026-11-17T18:22:26Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-11-29T19:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-12-02T23:54:57Z"
     },
     {
         "id": "evt_resolution2027india_thu31dec20",
@@ -236,8 +216,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-12-02T17:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-12-02T23:54:57Z"
     },
     {
         "id": "evt_internationalrangolicompetition2_mon30nov20",
@@ -256,8 +236,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-11-26T03:27:19Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-11-29T19:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-11-30T01:54:57Z"
     },
     {
         "id": "evt_shrishyamsankalpsandhyaftkanhaiy_sat12dec20",
@@ -276,8 +256,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-20T14:14:20Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-11-30T05:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-11-30T11:54:57Z"
     },
     {
         "id": "evt_premierschoolsexhibitionraipur_sat23jan20",
@@ -296,28 +276,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-04T14:32:55Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-12-02T17:36:47Z"
-    },
-    {
-        "id": "evt_akshaysrivastavalivestandupcomed_sat05dec20",
-        "title": "Akshay Srivastava Live Standup Comedy RAIPUR",
-        "date": "Sat, 05 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Akhada By RCC, Raipur Capital (NOT TOWER, Hotel Babylon, 512, VIP chowk, Jivan Vihar, Raipur",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjAxNzk5MjVjMzBiLmpwZw.avif",
-        "link": "https://allevents.in/raipur/akshay-srivastava-live-standup-comedy-raipur-tickets/80001608061821",
-        "category": "Shows",
-        "tag": "week",
-        "description": "Live event at Akhada By RCC, Raipur Capital (NOT TOWER, Hotel Babylon, 512, VIP chowk, Jivan Vihar, Raipur: 'Akshay Srivastava Live Standup Comedy RAIPUR'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
-        "first_seen_at": "2026-11-21T18:59:47Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-11-30T05:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-12-02T23:54:57Z"
     },
     {
         "id": "evt_farewellanentropyofseperation_sun20dec20",
@@ -336,48 +296,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-22T01:07:06Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-12-02T17:36:47Z"
-    },
-    {
-        "id": "evt_screeningofqatargrandprix_sun29nov20",
-        "title": "Screening of Qatar Grand Prix",
-        "date": "Sun, 29 Nov 2026",
-        "time": "Evening onwards",
-        "venue": "Underdoggs, Devendra Nagar, Raipur, Raipur Devendra Nagar",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy80ZmIyMTdiMC1lYzAxLTExZjEtYWU3ZS0zMWM1NmM4N2JkOWYtcmltZy13MTIwMC1oNjc1LWRjMzgxODA4LWdtaXIuanBnP3Y9MTc5NTk2MjU4MA.avif",
-        "link": "https://allevents.in/raipur/screening-of-qatar-grand-prix/4100031131221629",
-        "category": "Sports",
-        "tag": "week",
-        "description": "Live event at Underdoggs, Devendra Nagar, Raipur, Raipur Devendra Nagar: 'Screening of Qatar Grand Prix'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "HIGH",
-        "check_interval_hours": 2,
-        "first_seen_at": "2026-11-26T03:27:19Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-11-29T19:36:47Z"
-    },
-    {
-        "id": "evt_indiandesignerhaatexhibition_sat26dec20",
-        "title": "Indian Designer Haat Exhibition",
-        "date": "Sat, 26 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Hotel Babylon Inn, Jail Road, near Gobind Singh Square, Devendra Nagar, Raipur",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjAxNzNhMDAzMDc0LmpwZw.avif",
-        "link": "https://allevents.in/raipur/indian-designer-haat-exhibition-tickets/80002076705074",
-        "category": "Culture",
-        "tag": "week",
-        "description": "Live event at Hotel Babylon Inn, Jail Road, near Gobind Singh Square, Devendra Nagar, Raipur: 'Indian Designer Haat Exhibition'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "SPARSE",
-        "check_interval_hours": 72,
-        "first_seen_at": "2026-11-21T18:59:47Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-12-02T17:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-12-02T23:54:57Z"
     },
     {
         "id": "evt_mukulsharmaliveapoetryampstoryte_sun27dec20",
@@ -396,28 +316,48 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-05T17:17:06Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-12-02T17:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-12-02T23:54:57Z"
     },
     {
-        "id": "evt_welcome_sun29nov20",
-        "title": "Welcome",
-        "date": "Sun, 29 Nov 2026",
+        "id": "evt_akshaysrivastavalivestandupcomed_sat05dec20",
+        "title": "Akshay Srivastava Live Standup Comedy RAIPUR",
+        "date": "Sat, 05 Dec 2026",
         "time": "Evening onwards",
-        "venue": "Raipur, Chhattisgarh",
+        "venue": "Akhada By RCC, Raipur Capital (NOT TOWER, Hotel Babylon, 512, VIP chowk, Jivan Vihar, Raipur",
         "price": "Book on AllEvents",
         "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy83OTE3ZTdlYjJlYTYzYjg5YjU3MjZmMGJiMWY1YTdiZGIxOTU1MTc0MThiYzg2NzRiNDgxM2Y3NTBhZjc3NTgwLXJpbWctdzEyMDAtaDY3NS1kYzI4OThmOC1nbWlyP3Y9MTc5NTg5NDgzMw.avif",
-        "link": "https://allevents.in/raipur/welcome/200031161692733",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjAxNzk5MjVjMzBiLmpwZw.avif",
+        "link": "https://allevents.in/raipur/akshay-srivastava-live-standup-comedy-raipur-tickets/80001608061821",
         "category": "Shows",
         "tag": "week",
-        "description": "Live event at Raipur, Chhattisgarh: 'Welcome'. Get tickets directly on AllEvents.",
+        "description": "Live event at Akhada By RCC, Raipur Capital (NOT TOWER, Hotel Babylon, 512, VIP chowk, Jivan Vihar, Raipur: 'Akshay Srivastava Live Standup Comedy RAIPUR'. Get tickets directly on AllEvents.",
         "verification_status": "CONFIRMED",
-        "freshness_tier": "HIGH",
-        "check_interval_hours": 2,
-        "first_seen_at": "2026-11-28T23:32:14Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-11-29T19:36:47Z"
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2026-11-21T18:59:47Z",
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-11-30T11:54:57Z"
+    },
+    {
+        "id": "evt_indiandesignerhaatexhibition_sat26dec20",
+        "title": "Indian Designer Haat Exhibition",
+        "date": "Sat, 26 Dec 2026",
+        "time": "Evening onwards",
+        "venue": "Hotel Babylon Inn, Jail Road, near Gobind Singh Square, Devendra Nagar, Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjAxNzNhMDAzMDc0LmpwZw.avif",
+        "link": "https://allevents.in/raipur/indian-designer-haat-exhibition-tickets/80002076705074",
+        "category": "Culture",
+        "tag": "week",
+        "description": "Live event at Hotel Babylon Inn, Jail Road, near Gobind Singh Square, Devendra Nagar, Raipur: 'Indian Designer Haat Exhibition'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "SPARSE",
+        "check_interval_hours": 72,
+        "first_seen_at": "2026-11-21T18:59:47Z",
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-12-02T23:54:57Z"
     },
     {
         "id": "evt_blahblahlastnight_thu31dec20",
@@ -436,8 +376,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-26T03:27:19Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-12-02T17:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-12-02T23:54:57Z"
     },
     {
         "id": "evt_oshojainmeregharchaloindiatour_sun07feb20",
@@ -456,8 +396,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-10-17T20:25:51Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-12-02T17:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-12-02T23:54:57Z"
     },
     {
         "id": "evt_dulhesahabraipur_tue05jan20",
@@ -472,12 +412,12 @@
         "category": "Shows",
         "tag": "week",
         "description": "Live event at Dulhe Sahab Raipur, Raipur KAPDA MARKET, HANUMAN MANDIR KE PASS, Main Road, in front of GATE NO.2, Pandri, Raipur: 'Dulhe Sahab Raipur'. Get tickets directly on AllEvents.",
-        "verification_status": "NEW",
+        "verification_status": "CONFIRMED",
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-29T17:36:47Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-12-02T17:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-12-02T23:54:57Z"
     },
     {
         "id": "evt_boriyakalaplotes_thu04mar20",
@@ -496,8 +436,28 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-06T16:41:24Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-12-02T17:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-12-02T23:54:57Z"
+    },
+    {
+        "id": "evt_jayparap_fri02apr20",
+        "title": "Jay parap",
+        "date": "Fri, 02 Apr 2027",
+        "time": "Evening onwards",
+        "venue": "Nakati, Raipur Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8xZGFlMjA2ZTIwNTE5ZDdjMjQ2N2Y3N2JhMzY0N2MyMjFkZTkyZjY2ODJlNzk4NjZjMzY0ZTQwMzhkMmM4MmRjLXJpbWctdzEyMDAtaDY2OS1kY2Y4ZTgxOC1nbWlyP3Y9MTc5NTk2NTA2OA.avif",
+        "link": "https://allevents.in/raipur/jay-parap/200031168085408",
+        "category": "Shows",
+        "tag": "week",
+        "description": "Live event at Nakati, Raipur Raipur: 'Jay parap'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "SPARSE",
+        "check_interval_hours": 72,
+        "first_seen_at": "2026-11-29T17:36:47Z",
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-12-02T23:54:57Z"
     },
     {
         "id": "evt_acereflectraipur_thu10jun20",
@@ -516,28 +476,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-24T02:05:58Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-12-02T17:36:47Z"
-    },
-    {
-        "id": "evt_jayparap_fri02apr20",
-        "title": "Jay parap",
-        "date": "Fri, 02 Apr 2027",
-        "time": "Evening onwards",
-        "venue": "Nakati, Raipur Raipur",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8xZGFlMjA2ZTIwNTE5ZDdjMjQ2N2Y3N2JhMzY0N2MyMjFkZTkyZjY2ODJlNzk4NjZjMzY0ZTQwMzhkMmM4MmRjLXJpbWctdzEyMDAtaDY2OS1kY2Y4ZTgxOC1nbWlyP3Y9MTc5NTk2NTA2OA.avif",
-        "link": "https://allevents.in/raipur/jay-parap/200031168085408",
-        "category": "Shows",
-        "tag": "week",
-        "description": "Live event at Nakati, Raipur Raipur: 'Jay parap'. Get tickets directly on AllEvents.",
-        "verification_status": "NEW",
-        "freshness_tier": "SPARSE",
-        "check_interval_hours": 72,
-        "first_seen_at": "2026-11-29T17:36:47Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-12-02T17:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-12-02T23:54:57Z"
     },
     {
         "id": "evt_chhattisgarhcomedytourftvivekvid_upcomingev",
@@ -556,28 +496,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-18T20:19:37Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-11-30T05:36:47Z"
-    },
-    {
-        "id": "evt_aiagentautomationworkshopbylaksh_upcomingev",
-        "title": "Ai Agent & Automation Workshop by Lakshit Sethiya",
-        "date": "Upcoming Event",
-        "time": "Evening onwards",
-        "venue": "Raipur, Chhattisgarh",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-az.allevents.in/events2/banners/4d142350-e827-11f1-8094-e77f3f8c6b64-rimg-w1200-h600-dcf8f8f8-gmir.jpg?v=1795539091",
-        "link": "https://allevents.in/raipur/ai-agent-and-automation-workshop-by-lakshit-sethiya/3900031064657644",
-        "category": "Culture",
-        "tag": "week",
-        "description": "Live event at Raipur, Chhattisgarh: 'Ai Agent & Automation Workshop by Lakshit Sethiya'. Tickets available on AllEvents.",
-        "verification_status": "NEW",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
-        "first_seen_at": "2026-11-29T17:36:47Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-11-30T05:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-11-30T11:54:57Z"
     },
     {
         "id": "evt_mukulsharmaliveapoetrystorytelli_upcomingev",
@@ -596,8 +516,28 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-12T19:47:08Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-11-30T05:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-11-30T11:54:57Z"
+    },
+    {
+        "id": "evt_screeningofqatargrandprix_upcomingev",
+        "title": "Screening of Qatar Grand Prix",
+        "date": "Upcoming Event",
+        "time": "Evening onwards",
+        "venue": "Raipur, Chhattisgarh",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-az.allevents.in/events3/banners/4fb217b0-ec01-11f1-ae7e-31c56c87bd9f-rimg-w1200-h675-dc381808-gmir.jpg?v=1795962580",
+        "link": "https://allevents.in/raipur/screening-of-qatar-grand-prix/4100031131221629",
+        "category": "Sports",
+        "tag": "week",
+        "description": "Live event at Raipur, Chhattisgarh: 'Screening of Qatar Grand Prix'. Tickets available on AllEvents.",
+        "verification_status": "NEW",
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2026-11-29T23:54:57Z",
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-11-30T11:54:57Z"
     },
     {
         "id": "evt_11poolofferatunderdoggsraipur_upcomingev",
@@ -616,8 +556,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-11-30T05:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-11-30T11:54:57Z"
     },
     {
         "id": "evt_fakeresignationparty_upcomingev",
@@ -636,8 +576,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-11-30T05:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-11-30T11:54:57Z"
     },
     {
         "id": "evt_exkishaadi_upcomingev",
@@ -656,8 +596,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-11-30T05:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-11-30T11:54:57Z"
     },
     {
         "id": "evt_saturdayglamwithyogeshrawat_upcomingev",
@@ -676,8 +616,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T22:32:52Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-11-30T05:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-11-30T11:54:57Z"
     },
     {
         "id": "evt_manchesterunitedvstottenhamhotsp_upcomingev",
@@ -696,8 +636,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-11-30T05:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-11-30T11:54:57Z"
     },
     {
         "id": "evt_raaserang_upcomingev",
@@ -716,8 +656,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-11-30T05:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-11-30T11:54:57Z"
     },
     {
         "id": "evt_royalgarbaraipur_upcomingev",
@@ -736,7 +676,7 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T16:51:40Z",
-        "last_verified_at": "2026-11-29T17:36:47Z",
-        "next_check_due": "2026-11-30T05:36:47Z"
+        "last_verified_at": "2026-11-29T23:54:57Z",
+        "next_check_due": "2026-11-30T11:54:57Z"
     }
 ]
