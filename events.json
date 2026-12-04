@@ -16,8 +16,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-09T05:51:22Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-06T17:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-07T09:34:52Z"
     },
     {
         "id": "evt_themanifestationretreatraipur_sat05dec20",
@@ -36,8 +36,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-11-19T20:23:37Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-03T19:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-04T11:34:52Z"
     },
     {
         "id": "evt_hirathegreatchhattisgarhrun2026_sun20dec20",
@@ -56,28 +56,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-06T16:41:24Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-06T17:13:13Z"
-    },
-    {
-        "id": "evt_akshaysrivastavalivestandupcomed_sat05dec20",
-        "title": "Akshay Srivastava Live Standup Comedy RAIPUR",
-        "date": "Sat, 05 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Akhada By RCC, Raipur Capital (NOT TOWER, Hotel Babylon, 512, VIP chowk, Jivan Vihar, Raipur",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjAxNzk5MjVjMzBiLmpwZw.avif",
-        "link": "https://allevents.in/raipur/akshay-srivastava-live-standup-comedy-raipur-tickets/80001608061821",
-        "category": "Shows",
-        "tag": "week",
-        "description": "Live event at Akhada By RCC, Raipur Capital (NOT TOWER, Hotel Babylon, 512, VIP chowk, Jivan Vihar, Raipur: 'Akshay Srivastava Live Standup Comedy RAIPUR'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "HIGH",
-        "check_interval_hours": 2,
-        "first_seen_at": "2026-11-21T18:59:47Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-03T19:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-07T09:34:52Z"
     },
     {
         "id": "evt_itsathegreatraipurvelo2026_sun06dec20",
@@ -93,11 +73,11 @@
         "tag": "week",
         "description": "Live event at Naya Raipur, Raipur Naya Raipur: '🚴‍♂️ ITSA THE GREAT RAIPUR VELO 2026 🏆'. Get tickets directly on AllEvents.",
         "verification_status": "CONFIRMED",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
+        "freshness_tier": "HIGH",
+        "check_interval_hours": 2,
         "first_seen_at": "2026-11-06T16:41:24Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-04T05:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-04T11:34:52Z"
     },
     {
         "id": "evt_chhattisgarhcomedytourftvivekvid_sun20dec20",
@@ -116,8 +96,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-18T20:19:37Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-06T17:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-07T09:34:52Z"
     },
     {
         "id": "evt_thegreatchhattisgarhrun2026_sun20dec20",
@@ -136,8 +116,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-25T08:04:05Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-06T17:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-07T09:34:52Z"
     },
     {
         "id": "evt_raipurcomedyfestival_sun20dec20",
@@ -156,8 +136,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-06T17:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-07T09:34:52Z"
     },
     {
         "id": "evt_shrishyamsankalpsandhyaftkanhaiy_sat12dec20",
@@ -176,68 +156,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-20T14:14:20Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-04T05:13:13Z"
-    },
-    {
-        "id": "evt_screeningofchelseavsliverpoolatu_sat05dec20",
-        "title": "Screening of Chelsea vs Liverpool at Underdoggs Raipur",
-        "date": "Sat, 05 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Underdoggs, Devendra Nagar, Raipur, Raipur Devendra Nagar",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvZDJkZmY4ZjAtZWYwMy0xMWYxLThmNjgtMjViMzZlZTQ2NzA0LXJpbWctdzEyMDAtaDY3NS1kYzU4MTg5OC1nbWlyLmpwZz92PTE3OTYyOTM1MTI.avif",
-        "link": "https://allevents.in/raipur/screening-of-chelsea-vs-liverpool-at-underdoggs-raipur/4100031198863413",
-        "category": "Sports",
-        "tag": "week",
-        "description": "Live event at Underdoggs, Devendra Nagar, Raipur, Raipur Devendra Nagar: 'Screening of Chelsea vs Liverpool at Underdoggs Raipur'. Get tickets directly on AllEvents.",
-        "verification_status": "NEW",
-        "freshness_tier": "HIGH",
-        "check_interval_hours": 2,
-        "first_seen_at": "2026-12-03T17:13:13Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-03T19:13:13Z"
-    },
-    {
-        "id": "evt_18thsikhpremierleague2026_fri04dec20",
-        "title": "18th SIKH PREMIER LEAGUE, 2026",
-        "date": "Fri, 04 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Raipur, Raipur Raipur",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9jNTE2MjAwOTg0NzRjN2E3Nzk4ODNjMDUwZjdjNTVhNjMwM2E3NzgzOTRlNTM0MzQzYzI3ODViNjQwNjcyNjEwLXJpbWctdzEyMDAtaDE1MDAtZGNmOGY4ZTgtZ21pcj92PTE3OTQ2MjkxNjE.avif",
-        "link": "https://allevents.in/raipur/18th-sikh-premier-league-2026/200031043091901",
-        "category": "Shows",
-        "tag": "week",
-        "description": "Live event at Raipur, Raipur Raipur: '18th SIKH PREMIER LEAGUE, 2026'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "HIGH",
-        "check_interval_hours": 2,
-        "first_seen_at": "2026-11-14T10:02:00Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-03T19:13:13Z"
-    },
-    {
-        "id": "evt_imaaratexpo_wed16dec20",
-        "title": "IMAARAT EXPO",
-        "date": "Wed, 16 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Shriram Business Park, Raipur Infornt of MGM Eye Institute Amaseoni, Vidhan Sabha Rd, Raipur 493111",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy84MDRlNzU5MC1lN2QyLTExZjEtOWY5OS03ZDNmMjQ5ZDFlNWYtcmltZy13MTIwMC1oNzI5LWRjZjhmOGY4LWdtaXIucG5nP3Y9MTc5NTUwMjY3MA.avif",
-        "link": "https://allevents.in/raipur/imaarat-expo/3700031114848730",
-        "category": "Culture",
-        "tag": "week",
-        "description": "Live event at Shriram Business Park, Raipur Infornt of MGM Eye Institute Amaseoni, Vidhan Sabha Rd, Raipur 493111: 'IMAARAT EXPO'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
-        "first_seen_at": "2026-11-24T13:29:46Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-04T05:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-04T21:34:52Z"
     },
     {
         "id": "evt_sevenvowsaholisticweddingexhibit_thu24dec20",
@@ -256,8 +176,48 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-06T17:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-07T09:34:52Z"
+    },
+    {
+        "id": "evt_screeningofchelseavsliverpoolatu_sat05dec20",
+        "title": "Screening of Chelsea vs Liverpool at Underdoggs Raipur",
+        "date": "Sat, 05 Dec 2026",
+        "time": "Evening onwards",
+        "venue": "Underdoggs, Devendra Nagar, Raipur, Raipur Devendra Nagar",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvZDJkZmY4ZjAtZWYwMy0xMWYxLThmNjgtMjViMzZlZTQ2NzA0LXJpbWctdzEyMDAtaDY3NS1kYzU4MTg5OC1nbWlyLmpwZz92PTE3OTYyOTM1MTI.avif",
+        "link": "https://allevents.in/raipur/screening-of-chelsea-vs-liverpool-at-underdoggs-raipur/4100031198863413",
+        "category": "Sports",
+        "tag": "week",
+        "description": "Live event at Underdoggs, Devendra Nagar, Raipur, Raipur Devendra Nagar: 'Screening of Chelsea vs Liverpool at Underdoggs Raipur'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "HIGH",
+        "check_interval_hours": 2,
+        "first_seen_at": "2026-12-03T17:13:13Z",
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-04T11:34:52Z"
+    },
+    {
+        "id": "evt_imaaratexpo_wed16dec20",
+        "title": "IMAARAT EXPO",
+        "date": "Wed, 16 Dec 2026",
+        "time": "Evening onwards",
+        "venue": "Shriram Business Park, Raipur Infornt of MGM Eye Institute Amaseoni, Vidhan Sabha Rd, Raipur 493111",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy84MDRlNzU5MC1lN2QyLTExZjEtOWY5OS03ZDNmMjQ5ZDFlNWYtcmltZy13MTIwMC1oNzI5LWRjZjhmOGY4LWdtaXIucG5nP3Y9MTc5NTUwMjY3MA.avif",
+        "link": "https://allevents.in/raipur/imaarat-expo/3700031114848730",
+        "category": "Culture",
+        "tag": "week",
+        "description": "Live event at Shriram Business Park, Raipur Infornt of MGM Eye Institute Amaseoni, Vidhan Sabha Rd, Raipur 493111: 'IMAARAT EXPO'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2026-11-24T13:29:46Z",
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-04T21:34:52Z"
     },
     {
         "id": "evt_resolution2027india_thu31dec20",
@@ -276,8 +236,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-06T17:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-07T09:34:52Z"
     },
     {
         "id": "evt_screeningofabudhabigrandprixatun_sun06dec20",
@@ -292,12 +252,32 @@
         "category": "Sports",
         "tag": "week",
         "description": "Live event at Underdoggs, Devendra Nagar, Raipur, Raipur Devendra Nagar: 'Screening of Abu Dhabi Grand Prix at Underdoggs Raipur'. Get tickets directly on AllEvents.",
-        "verification_status": "NEW",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "HIGH",
+        "check_interval_hours": 2,
         "first_seen_at": "2026-12-03T17:13:13Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-04T05:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-04T11:34:52Z"
+    },
+    {
+        "id": "evt_raipurglobalsolarexpocgeastindia_fri08jan20",
+        "title": "Raipur – Global Solar Expo CG, East India &amp; Chhattisgarh 2027",
+        "date": "Fri, 08 Jan 2027",
+        "time": "9:30 AM onwards",
+        "venue": "Hukam’s Lalit Mahal, Raipur New Raipur Interchange Serikheri, Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9lYTNlMzY0ZWQ0ZTc4Y2QxYzczMzI5ODMyZGNiZjViNWJlYjBlMDdlOTY1YjkyNzI3MDc1MGI1MzZiYTU1MTJiLXJpbWctdzk2MC1oNTAzLWRjZjhmOGY4LWdtaXI_dj0xNzk2MzE3OTI3.avif",
+        "link": "https://allevents.in/raipur/raipur-global-solar-expo-cg-east-india-and-chhattisgarh-2027/200031200905007",
+        "category": "Culture",
+        "tag": "week",
+        "description": "Live event at Hukam’s Lalit Mahal, Raipur New Raipur Interchange Serikheri, Raipur: 'Raipur – Global Solar Expo CG, East India &amp; Chhattisgarh 2027'. Get tickets directly on AllEvents.",
+        "verification_status": "NEW",
+        "freshness_tier": "SPARSE",
+        "check_interval_hours": 72,
+        "first_seen_at": "2026-12-04T09:34:52Z",
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-07T09:34:52Z"
     },
     {
         "id": "evt_premierschoolsexhibitionraipur_sat23jan20",
@@ -316,8 +296,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-04T14:32:55Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-06T17:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-07T09:34:52Z"
     },
     {
         "id": "evt_farewellanentropyofseperation_sun20dec20",
@@ -336,8 +316,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-22T01:07:06Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-06T17:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-07T09:34:52Z"
     },
     {
         "id": "evt_mukulsharmaliveapoetryampstoryte_sun27dec20",
@@ -356,8 +336,28 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-05T17:17:06Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-06T17:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-07T09:34:52Z"
+    },
+    {
+        "id": "evt_akshaysrivastavalivestandupcomed_sat05dec20",
+        "title": "Akshay Srivastava Live Standup Comedy RAIPUR",
+        "date": "Sat, 05 Dec 2026",
+        "time": "Evening onwards",
+        "venue": "Akhada By RCC, Raipur Capital (NOT TOWER, Hotel Babylon, 512, VIP chowk, Jivan Vihar, Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjAxNzk5MjVjMzBiLmpwZw.avif",
+        "link": "https://allevents.in/raipur/akshay-srivastava-live-standup-comedy-raipur-tickets/80001608061821",
+        "category": "Shows",
+        "tag": "week",
+        "description": "Live event at Akhada By RCC, Raipur Capital (NOT TOWER, Hotel Babylon, 512, VIP chowk, Jivan Vihar, Raipur: 'Akshay Srivastava Live Standup Comedy RAIPUR'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "HIGH",
+        "check_interval_hours": 2,
+        "first_seen_at": "2026-11-21T18:59:47Z",
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-04T11:34:52Z"
     },
     {
         "id": "evt_indiandesignerhaatexhibition_sat26dec20",
@@ -376,8 +376,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-21T18:59:47Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-06T17:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-07T09:34:52Z"
     },
     {
         "id": "evt_blahblahlastnight_thu31dec20",
@@ -396,8 +396,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-26T03:27:19Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-06T17:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-07T09:34:52Z"
     },
     {
         "id": "evt_internationalrangolipraisedistri_sun06dec20",
@@ -413,11 +413,31 @@
         "tag": "week",
         "description": "Live event at Mahakoshal Art Gallery Raipur, Raipur Tripti, G E Road, Jai Stambh Chowk, Raipur H O, Raipur: 'International Rangoli Praise Distribution Ceremonies 2026'. Get tickets directly on AllEvents.",
         "verification_status": "CONFIRMED",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
+        "freshness_tier": "HIGH",
+        "check_interval_hours": 2,
         "first_seen_at": "2026-12-02T15:00:03Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-04T05:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-04T11:34:52Z"
+    },
+    {
+        "id": "evt_createyourowndestiny_sat19dec20",
+        "title": "create your own destiny",
+        "date": "Sat, 19 Dec 2026",
+        "time": "Evening onwards",
+        "venue": "Raipur, Raipur Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8wOGFlNWE3YjYwZjJiNTIwNTczMDQ2NzZiZmY0NTZhNDEzY2NiYTRhMDY1YjkwNTAzY2M1NTc2ZDI4NmFmOTYwLXJpbWctdzEyMDAtaDY2OS1kY2Y4YzhmOC1nbWlyP3Y9MTc5NjMxNzk0Nw.avif",
+        "link": "https://allevents.in/raipur/create-your-own-destiny/200031200913827",
+        "category": "Shows",
+        "tag": "week",
+        "description": "Live event at Raipur, Raipur Raipur: 'create your own destiny'. Get tickets directly on AllEvents.",
+        "verification_status": "NEW",
+        "freshness_tier": "SPARSE",
+        "check_interval_hours": 72,
+        "first_seen_at": "2026-12-04T09:34:52Z",
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-07T09:34:52Z"
     },
     {
         "id": "evt_oshojainmeregharchaloindiatour_sun07feb20",
@@ -436,8 +456,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-10-17T20:25:51Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-06T17:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-07T09:34:52Z"
     },
     {
         "id": "evt_boriyakalaplotes_thu04mar20",
@@ -456,8 +476,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-06T16:41:24Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-06T17:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-07T09:34:52Z"
     },
     {
         "id": "evt_jayparap_fri02apr20",
@@ -476,8 +496,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-29T17:36:47Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-06T17:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-07T09:34:52Z"
     },
     {
         "id": "evt_acereflectraipur_thu10jun20",
@@ -496,8 +516,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-24T02:05:58Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-06T17:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-07T09:34:52Z"
     },
     {
         "id": "evt_chhattisgarhcomedytourftvivekvid_upcomingev",
@@ -516,8 +536,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-18T20:19:37Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-04T05:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-04T21:34:52Z"
     },
     {
         "id": "evt_mukulsharmaliveapoetrystorytelli_upcomingev",
@@ -536,8 +556,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-12T19:47:08Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-04T05:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-04T21:34:52Z"
     },
     {
         "id": "evt_11poolofferatunderdoggsraipur_upcomingev",
@@ -547,7 +567,7 @@
         "venue": "Underdoggs Raipur",
         "price": "Book on SortMyScene",
         "source": "SortMyScene",
-        "image": "https://cdn.sortmyscene.com/event-cards/6abbc7e4d7b20045d769d8ae-4773945c04e3.jpg",
+        "image": "https://cdn.sortmyscene.com/event-cards/6abbc7e4d7b20045d769d8ae-422b215f5801.jpg",
         "link": "https://sortmyscene.com/event/1-1-pool-offer-at-underdoggs-raipur-tuesday-pool-deal-play-one-get-one-free-oct-06-2026",
         "category": "Clubs",
         "tag": "week",
@@ -556,8 +576,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-04T05:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-04T21:34:52Z"
     },
     {
         "id": "evt_fakeresignationparty_upcomingev",
@@ -576,8 +596,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-04T05:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-04T21:34:52Z"
     },
     {
         "id": "evt_exkishaadi_upcomingev",
@@ -587,7 +607,7 @@
         "venue": "The Haunt Dive 2.0, Raipur",
         "price": "Book on SortMyScene",
         "source": "SortMyScene",
-        "image": "https://cdn.sortmyscene.com/event-cards/6aaed391df46593fe22bdc64-31d05567ee8e.jpg",
+        "image": "https://cdn.sortmyscene.com/event-cards/6aaed391df46593fe22bdc64-f0b1a80ec834.jpg",
         "link": "https://sortmyscene.com/event/ex-ki-shaadi-oct-10-2026",
         "category": "Clubs",
         "tag": "week",
@@ -596,8 +616,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-04T05:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-04T21:34:52Z"
     },
     {
         "id": "evt_saturdayglamwithyogeshrawat_upcomingev",
@@ -616,8 +636,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T22:32:52Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-04T05:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-04T21:34:52Z"
     },
     {
         "id": "evt_manchesterunitedvstottenhamhotsp_upcomingev",
@@ -627,7 +647,7 @@
         "venue": "Underdoggs Raipur",
         "price": "Book on SortMyScene",
         "source": "SortMyScene",
-        "image": "https://cdn.sortmyscene.com/event-cards/6abd0c6e75f2784ea2185a2c-835ce3d2af66.jpg",
+        "image": "https://cdn.sortmyscene.com/event-cards/6abd0c6e75f2784ea2185a2c-aac8f756251b.jpg",
         "link": "https://sortmyscene.com/event/manchester-united-vs-tottenham-hotspur-underdoggs-raipur-raipur-oct-10-2026",
         "category": "Sports",
         "tag": "week",
@@ -636,8 +656,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-04T05:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-04T21:34:52Z"
     },
     {
         "id": "evt_raaserang_upcomingev",
@@ -656,8 +676,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-04T05:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-04T21:34:52Z"
     },
     {
         "id": "evt_royalgarbaraipur_upcomingev",
@@ -667,7 +687,7 @@
         "venue": "Hotel Royal Castle, Raipur",
         "price": "Book on SortMyScene",
         "source": "SortMyScene",
-        "image": "https://cdn.sortmyscene.com/event-cards/6abd23fb2ffa8b682ec3a6a6-7db732371a6d.jpg",
+        "image": "https://cdn.sortmyscene.com/event-cards/6abd23fb2ffa8b682ec3a6a6-cf14ffc11754.jpg",
         "link": "https://sortmyscene.com/event/royal-garba-oct-11-2026",
         "category": "Culture",
         "tag": "week",
@@ -676,7 +696,7 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T16:51:40Z",
-        "last_verified_at": "2026-12-03T17:13:13Z",
-        "next_check_due": "2026-12-04T05:13:13Z"
+        "last_verified_at": "2026-12-04T09:34:52Z",
+        "next_check_due": "2026-12-04T21:34:52Z"
     }
 ]
