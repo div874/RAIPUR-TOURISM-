@@ -16,8 +16,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-09T05:51:22Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-09T11:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-09T20:16:38Z"
     },
     {
         "id": "evt_hirathegreatchhattisgarhrun2026_sun20dec20",
@@ -36,28 +36,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-06T16:41:24Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T23:39:45Z"
-    },
-    {
-        "id": "evt_itsathegreatraipurvelo2026_sun06dec20",
-        "title": "🚴‍♂️ ITSA THE GREAT RAIPUR VELO 2026 🏆",
-        "date": "Sun, 06 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Naya Raipur, Raipur Naya Raipur",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9mNzJkNGVhODZiMDQzOGRmMmUyNjFlNzI0Njk0NjNhZmMyN2YzNTNjNDMxZjQ4MjgwZWFjYmFhNWQzN2FhZTY0LXJpbWctdzEyMDAtaDYyOC1kY2Y4ZjhmOC1nbWlyP3Y9MTc5Mzk1MDg4Mg.avif",
-        "link": "https://allevents.in/raipur/itsa-the-great-raipur-velo-2026/200030982508023",
-        "category": "Shows",
-        "tag": "week",
-        "description": "Live event at Naya Raipur, Raipur Naya Raipur: '🚴‍♂️ ITSA THE GREAT RAIPUR VELO 2026 🏆'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "HIGH",
-        "check_interval_hours": 2,
-        "first_seen_at": "2026-11-06T16:41:24Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T13:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-07T08:16:38Z"
     },
     {
         "id": "evt_chhattisgarhcomedytourftvivekvid_sun20dec20",
@@ -76,8 +56,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-18T20:19:37Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T23:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-07T08:16:38Z"
     },
     {
         "id": "evt_thegreatchhattisgarhrun2026_sun20dec20",
@@ -96,8 +76,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-25T08:04:05Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T23:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-07T08:16:38Z"
     },
     {
         "id": "evt_raipurcomedyfestival_sun20dec20",
@@ -116,8 +96,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T23:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-07T08:16:38Z"
     },
     {
         "id": "evt_90snostalgiaftdjmosh_thu10dec20",
@@ -136,8 +116,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-05T20:16:24Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T23:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-07T08:16:38Z"
     },
     {
         "id": "evt_shrishyamsankalpsandhyaftkanhaiy_sat12dec20",
@@ -156,8 +136,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-20T14:14:20Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T23:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-07T08:16:38Z"
     },
     {
         "id": "evt_imaaratexpo_wed16dec20",
@@ -176,8 +156,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-24T13:29:46Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T23:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-07T08:16:38Z"
     },
     {
         "id": "evt_sevenvowsaholisticweddingexhibit_thu24dec20",
@@ -196,8 +176,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-09T11:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-09T20:16:38Z"
     },
     {
         "id": "evt_resolution2027india_thu31dec20",
@@ -216,28 +196,28 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-09T11:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-09T20:16:38Z"
     },
     {
-        "id": "evt_popthatcherry_sun06dec20",
-        "title": "Pop that Cherry",
-        "date": "Sun, 06 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Romeo Lane, Raipur F&amp;B 2 &amp; 3, 2nd Floor, Avinash One, Vishal Nagar, Raipur",
+        "id": "evt_exhibitionofhandwovenbanarasisar_wed09dec20",
+        "title": "Exhibition of Handwoven Banarasi Sarees, dupattas &amp; suit fabric sets in Raipur",
+        "date": "Wed, 09 Dec 2026",
+        "time": "11:00 AM onwards",
+        "venue": "Hyatt Raipur, Raipur HYATT RAIPUR, Raipur",
         "price": "Book on AllEvents",
         "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy9hNWEyMzcwMC1mMDFmLTExZjEtOGY2OC0yNWIzNmVlNDY3MDQtcmltZy13MTIwMC1oNjc0LWRjNTgwODA4LWdtaXIuanBnP3Y9MTc5NjQxNTQxMw.avif",
-        "link": "https://allevents.in/raipur/pop-that-cherry/4100031210628954",
-        "category": "Shows",
+        "image": "https://dyn-image.allevents.in/generate-image?v=4&title=Exhibition+of+Handwoven+Banarasi+Sarees%2C+dupattas+%26+suit+fabric+sets+in+Raipur&date=Wed+Dec+09+2026+at+11%3A00+am&bg=3",
+        "link": "https://allevents.in/raipur/exhibition-of-handwoven-banarasi-sarees-dupattas-and-suit-fabric-sets-in-raipur/200031227587442",
+        "category": "Culture",
         "tag": "week",
-        "description": "Live event at Romeo Lane, Raipur F&amp;B 2 &amp; 3, 2nd Floor, Avinash One, Vishal Nagar, Raipur: 'Pop that Cherry'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "HIGH",
-        "check_interval_hours": 2,
-        "first_seen_at": "2026-12-05T02:50:33Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T13:39:45Z"
+        "description": "Live event at Hyatt Raipur, Raipur HYATT RAIPUR, Raipur: 'Exhibition of Handwoven Banarasi Sarees, dupattas &amp; suit fabric sets in Raipur'. Get tickets directly on AllEvents.",
+        "verification_status": "NEW",
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2026-12-06T20:16:38Z",
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-07T08:16:38Z"
     },
     {
         "id": "evt_premierschoolsexhibitionraipur_sat23jan20",
@@ -256,8 +236,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-04T14:32:55Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-09T11:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-09T20:16:38Z"
     },
     {
         "id": "evt_tarunsahariyalive_sat09jan20",
@@ -276,8 +256,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-05T20:16:24Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-09T11:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-09T20:16:38Z"
     },
     {
         "id": "evt_createyourowndestiny_sat19dec20",
@@ -296,8 +276,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-04T09:34:52Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T23:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-07T08:16:38Z"
     },
     {
         "id": "evt_farewellanentropyofseperation_sun20dec20",
@@ -316,8 +296,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-22T01:07:06Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T23:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-07T08:16:38Z"
     },
     {
         "id": "evt_mukulsharmaliveapoetryampstoryte_sun27dec20",
@@ -336,8 +316,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-05T17:17:06Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-09T11:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-09T20:16:38Z"
     },
     {
         "id": "evt_raipurglobalsolarexpocgeastindia_fri08jan20",
@@ -356,28 +336,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-04T09:34:52Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-09T11:39:45Z"
-    },
-    {
-        "id": "evt_screeningofabudhabigrandprixatun_sun06dec20",
-        "title": "Screening of Abu Dhabi Grand Prix at Underdoggs Raipur",
-        "date": "Sun, 06 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Underdoggs, Devendra Nagar, Raipur, Raipur Devendra Nagar",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy85NjUxYjk1MC1lZjI2LTExZjEtOGY2OC0yNWIzNmVlNDY3MDQtcmltZy13MTIwMC1oNjc0LWRjMDgwODI4LWdtaXIucG5nP3Y9MTc5NjMwODQ0Mw.avif",
-        "link": "https://allevents.in/raipur/screening-of-abu-dhabi-grand-prix-at-underdoggs-raipur/4100031200164004",
-        "category": "Sports",
-        "tag": "week",
-        "description": "Live event at Underdoggs, Devendra Nagar, Raipur, Raipur Devendra Nagar: 'Screening of Abu Dhabi Grand Prix at Underdoggs Raipur'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "HIGH",
-        "check_interval_hours": 2,
-        "first_seen_at": "2026-12-03T17:13:13Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T13:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-09T20:16:38Z"
     },
     {
         "id": "evt_indiandesignerhaatexhibition_sat26dec20",
@@ -396,8 +356,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-21T18:59:47Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-09T11:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-09T20:16:38Z"
     },
     {
         "id": "evt_blahblahlastnight_thu31dec20",
@@ -416,48 +376,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-26T03:27:19Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-09T11:39:45Z"
-    },
-    {
-        "id": "evt_screeningoftottenhamhotspurvsars_sun06dec20",
-        "title": "Screening of Tottenham Hotspur vs Arsenal at Underdoggs Raipur",
-        "date": "Sun, 06 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Underdoggs, Devendra Nagar, Raipur, Raipur Devendra Nagar",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8zYTExZmIxMC1lZmZjLTExZjEtOGY2OC0yNWIzNmVlNDY3MDQtcmltZy13MTIwMC1oNjc1LWRjMzgwODA4LWdtaXIuanBnP3Y9MTc5NjQwMDIwMQ.avif",
-        "link": "https://allevents.in/raipur/screening-of-tottenham-hotspur-vs-arsenal-at-underdoggs-raipur/4100031208421621",
-        "category": "Sports",
-        "tag": "week",
-        "description": "Live event at Underdoggs, Devendra Nagar, Raipur, Raipur Devendra Nagar: 'Screening of Tottenham Hotspur vs Arsenal at Underdoggs Raipur'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "HIGH",
-        "check_interval_hours": 2,
-        "first_seen_at": "2026-12-04T20:38:29Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T13:39:45Z"
-    },
-    {
-        "id": "evt_internationalrangolipraisedistri_sun06dec20",
-        "title": "International Rangoli Praise Distribution Ceremonies 2026",
-        "date": "Sun, 06 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Mahakoshal Art Gallery Raipur, Raipur Tripti, G E Road, Jai Stambh Chowk, Raipur H O, Raipur",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9hOTUwYjlkZDA4YmMwNjNjMjA0YjU4NzhkN2NjNWYxNTMzZDQwZjEyNWU2MDdlZGE3MjYyYTUyMzQ0ZGQ4YzkxLXJpbWctdzEwODAtaDEyNDctZGNlODY4MDgtZ21pcj92PTE3OTYxNDAyODc.avif",
-        "link": "https://allevents.in/raipur/international-rangoli-praise-distribution-ceremonies-2026/200031184784827",
-        "category": "Shows",
-        "tag": "week",
-        "description": "Live event at Mahakoshal Art Gallery Raipur, Raipur Tripti, G E Road, Jai Stambh Chowk, Raipur H O, Raipur: 'International Rangoli Praise Distribution Ceremonies 2026'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "HIGH",
-        "check_interval_hours": 2,
-        "first_seen_at": "2026-12-02T15:00:03Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T13:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-09T20:16:38Z"
     },
     {
         "id": "evt_oshojainmeregharchaloindiatour_sun07feb20",
@@ -476,8 +396,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-10-17T20:25:51Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-09T11:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-09T20:16:38Z"
     },
     {
         "id": "evt_boriyakalaplotes_thu04mar20",
@@ -496,8 +416,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-06T16:41:24Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-09T11:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-09T20:16:38Z"
     },
     {
         "id": "evt_jayparap_fri02apr20",
@@ -516,8 +436,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-29T17:36:47Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-09T11:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-09T20:16:38Z"
     },
     {
         "id": "evt_acereflectraipur_thu10jun20",
@@ -536,8 +456,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-24T02:05:58Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-09T11:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-09T20:16:38Z"
     },
     {
         "id": "evt_chhattisgarhcomedytourftvivekvid_upcomingev",
@@ -556,8 +476,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-18T20:19:37Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T23:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-07T08:16:38Z"
     },
     {
         "id": "evt_mukulsharmaliveapoetrystorytelli_upcomingev",
@@ -576,8 +496,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-12T19:47:08Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T23:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-07T08:16:38Z"
     },
     {
         "id": "evt_screeningofchelseavsliverpoolatu_upcomingev",
@@ -596,8 +516,48 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-05T20:16:24Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T23:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-07T08:16:38Z"
+    },
+    {
+        "id": "evt_popthatcherry_upcomingev",
+        "title": "Pop that Cherry",
+        "date": "Upcoming Event",
+        "time": "Evening onwards",
+        "venue": "Raipur, Chhattisgarh",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-az.allevents.in/events8/banners/a5a23700-f01f-11f1-8f68-25b36ee46704-rimg-w1200-h674-dc580808-gmir.jpg?v=1796415413",
+        "link": "https://allevents.in/raipur/pop-that-cherry/4100031210628954",
+        "category": "Shows",
+        "tag": "week",
+        "description": "Live event at Raipur, Chhattisgarh: 'Pop that Cherry'. Tickets available on AllEvents.",
+        "verification_status": "NEW",
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2026-12-06T20:16:38Z",
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-07T08:16:38Z"
+    },
+    {
+        "id": "evt_screeningofabudhabigrandprixatun_upcomingev",
+        "title": "Screening of Abu Dhabi Grand Prix at Underdoggs Raipur",
+        "date": "Upcoming Event",
+        "time": "Evening onwards",
+        "venue": "Raipur, Chhattisgarh",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-az.allevents.in/events3/banners/9651b950-ef26-11f1-8f68-25b36ee46704-rimg-w1200-h674-dc080828-gmir.png?v=1796308443",
+        "link": "https://allevents.in/raipur/screening-of-abu-dhabi-grand-prix-at-underdoggs-raipur/4100031200164004",
+        "category": "Sports",
+        "tag": "week",
+        "description": "Live event at Raipur, Chhattisgarh: 'Screening of Abu Dhabi Grand Prix at Underdoggs Raipur'. Tickets available on AllEvents.",
+        "verification_status": "NEW",
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2026-12-06T20:16:38Z",
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-07T08:16:38Z"
     },
     {
         "id": "evt_11poolofferatunderdoggsraipur_upcomingev",
@@ -616,8 +576,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T23:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-07T08:16:38Z"
     },
     {
         "id": "evt_fakeresignationparty_upcomingev",
@@ -636,8 +596,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T23:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-07T08:16:38Z"
     },
     {
         "id": "evt_exkishaadi_upcomingev",
@@ -656,8 +616,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T23:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-07T08:16:38Z"
     },
     {
         "id": "evt_saturdayglamwithyogeshrawat_upcomingev",
@@ -676,8 +636,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T22:32:52Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T23:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-07T08:16:38Z"
     },
     {
         "id": "evt_manchesterunitedvstottenhamhotsp_upcomingev",
@@ -696,8 +656,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T23:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-07T08:16:38Z"
     },
     {
         "id": "evt_raaserang_upcomingev",
@@ -716,8 +676,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T23:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-07T08:16:38Z"
     },
     {
         "id": "evt_royalgarbaraipur_upcomingev",
@@ -736,7 +696,7 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T16:51:40Z",
-        "last_verified_at": "2026-12-06T11:39:45Z",
-        "next_check_due": "2026-12-06T23:39:45Z"
+        "last_verified_at": "2026-12-06T20:16:38Z",
+        "next_check_due": "2026-12-07T08:16:38Z"
     }
 ]
