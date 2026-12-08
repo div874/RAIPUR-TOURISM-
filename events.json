@@ -7,7 +7,7 @@
         "venue": "Pandit Dindayal Upadhyay Auditorium, Raipur Near Science College Auditorium, Great Eastern Road, Raipur",
         "price": "Book on AllEvents",
         "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8xMzk3ZjQwMC1lYzhmLTExZjEtODMyNy1mZjFmYWIzNDJmN2EtcmltZy13MTIwMC1oNjAwLWRjNTgwODA4LWdtaXIuanBnP3Y9MTc5NjAyMzQ2Nw.avif",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy84MmM5MzIyMC1mMjVkLTExZjEtOTU3MS0xNzAzOTVjODY3OTEtcmltZy13MTIwMC1oNjAwLWRjNTgwODA4LWdtaXIuanBnP3Y9MTc5NjY2MTg4Ng.avif",
         "link": "https://allevents.in/raipur/humare-ram-raipur/3900031005414823",
         "category": "Shows",
         "tag": "week",
@@ -16,8 +16,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-09T05:51:22Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-10T13:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-11T04:11:11Z"
     },
     {
         "id": "evt_hirathegreatchhattisgarhrun2026_sun20dec20",
@@ -36,8 +36,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-06T16:41:24Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-08T01:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-08T16:11:11Z"
     },
     {
         "id": "evt_chhattisgarhcomedytourftvivekvid_sun20dec20",
@@ -56,8 +56,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-18T20:19:37Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-08T01:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-08T16:11:11Z"
     },
     {
         "id": "evt_thegreatchhattisgarhrun2026_sun20dec20",
@@ -76,8 +76,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-25T08:04:05Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-08T01:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-08T16:11:11Z"
     },
     {
         "id": "evt_raipurcomedyfestival_sun20dec20",
@@ -96,8 +96,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-08T01:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-08T16:11:11Z"
     },
     {
         "id": "evt_shrishyamsankalpsandhyaftkanhaiy_sat12dec20",
@@ -116,28 +116,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-20T14:14:20Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-08T01:00:13Z"
-    },
-    {
-        "id": "evt_imaaratexpo_wed16dec20",
-        "title": "IMAARAT EXPO",
-        "date": "Wed, 16 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Shriram Business Park, Raipur Infornt of MGM Eye Institute Amaseoni, Vidhan Sabha Rd, Raipur 493111",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy84MDRlNzU5MC1lN2QyLTExZjEtOWY5OS03ZDNmMjQ5ZDFlNWYtcmltZy13MTIwMC1oNzI5LWRjZjhmOGY4LWdtaXIucG5nP3Y9MTc5NTUwMjY3MA.avif",
-        "link": "https://allevents.in/raipur/imaarat-expo/3700031114848730",
-        "category": "Culture",
-        "tag": "week",
-        "description": "Live event at Shriram Business Park, Raipur Infornt of MGM Eye Institute Amaseoni, Vidhan Sabha Rd, Raipur 493111: 'IMAARAT EXPO'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
-        "first_seen_at": "2026-11-24T13:29:46Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-08T01:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-08T16:11:11Z"
     },
     {
         "id": "evt_sevenvowsaholisticweddingexhibit_thu24dec20",
@@ -156,8 +136,28 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-10T13:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-11T04:11:11Z"
+    },
+    {
+        "id": "evt_imaaratexpo_wed16dec20",
+        "title": "IMAARAT EXPO",
+        "date": "Wed, 16 Dec 2026",
+        "time": "Evening onwards",
+        "venue": "Shriram Business Park, Raipur Infornt of MGM Eye Institute Amaseoni, Vidhan Sabha Rd, Raipur 493111",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy84MDRlNzU5MC1lN2QyLTExZjEtOWY5OS03ZDNmMjQ5ZDFlNWYtcmltZy13MTIwMC1oNzI5LWRjZjhmOGY4LWdtaXIucG5nP3Y9MTc5NTUwMjY3MA.avif",
+        "link": "https://allevents.in/raipur/imaarat-expo/3700031114848730",
+        "category": "Culture",
+        "tag": "week",
+        "description": "Live event at Shriram Business Park, Raipur Infornt of MGM Eye Institute Amaseoni, Vidhan Sabha Rd, Raipur 493111: 'IMAARAT EXPO'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2026-11-24T13:29:46Z",
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-08T16:11:11Z"
     },
     {
         "id": "evt_resolution2027india_thu31dec20",
@@ -176,8 +176,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-10T13:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-11T04:11:11Z"
     },
     {
         "id": "evt_exhibitionofhandwovenbanarasisar_wed09dec20",
@@ -196,128 +196,28 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-06T20:16:38Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-07T15:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-08T06:11:11Z"
     },
     {
-        "id": "evt_premierschoolsexhibitionraipur_sat23jan20",
-        "title": "Premier Schools Exhibition , Raipur",
-        "date": "Sat, 23 Jan 2027",
-        "time": "Evening onwards",
-        "venue": "Raipur VIP Chowk, Raipur Currency Tower Shop GE road, Infront, VIP Rd",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8wMjkxNDBlYTMzOTZiNDZjZDhlMzlhMDJhMGNjMzc0ZDRjZDFjMTg0ZTZlNjVjMjFiM2Y0YzQwODMzMDFhZDY0LXJpbWctdzEyMDAtaDYyOC1kY2I4MTg1OC1nbWlyP3Y9MTc5MzM0MDI4MQ.avif",
-        "link": "https://allevents.in/raipur/premier-schools-exhibition-raipur/200030937769942",
-        "category": "Culture",
-        "tag": "week",
-        "description": "Live event at Raipur VIP Chowk, Raipur Currency Tower Shop GE road, Infront, VIP Rd: 'Premier Schools Exhibition , Raipur'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "SPARSE",
-        "check_interval_hours": 72,
-        "first_seen_at": "2026-11-04T14:32:55Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-10T13:00:13Z"
-    },
-    {
-        "id": "evt_tarunsahariyalive_sat09jan20",
-        "title": "Tarun Sahariya Live",
-        "date": "Sat, 09 Jan 2027",
-        "time": "Evening onwards",
-        "venue": "Venue To Be Announced",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9lNTZmZWEyMC1mMGMwLTExZjEtOGY2OC0yNWIzNmVlNDY3MDQtcmltZy13MTIwMC1oNjAwLWRjZjhkODA4LWdtaXIuanBnP3Y9MTc5NjQ4NDY5Nw.avif",
-        "link": "https://allevents.in/raipur/tarun-sahariya-live/3900031220050037",
-        "category": "Shows",
-        "tag": "week",
-        "description": "Live event at Venue To Be Announced: 'Tarun Sahariya Live'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "SPARSE",
-        "check_interval_hours": 72,
-        "first_seen_at": "2026-12-05T20:16:24Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-10T13:00:13Z"
-    },
-    {
-        "id": "evt_mukulsharmaliveapoetryampstoryte_sun27dec20",
-        "title": "Mukul Sharma Live - A Poetry &amp; Storytelling Show",
-        "date": "Sun, 27 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Venue To Be Announced",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8zNTQ0ZDhiMC1kZThmLTExZjEtYTdiZS0yOThiNWMwZWY1YjEtcmltZy13MTIwMC1oNjAwLWRjZjhlOGQ4LWdtaXIuanBnP3Y9MTc5NDQ4NDI5OQ.avif",
-        "link": "https://allevents.in/raipur/mukul-sharma-live-a-poetry-and-storytelling-show/3900030974549402",
-        "category": "Shows",
-        "tag": "week",
-        "description": "Live event at Venue To Be Announced: 'Mukul Sharma Live - A Poetry &amp; Storytelling Show'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "SPARSE",
-        "check_interval_hours": 72,
-        "first_seen_at": "2026-11-05T17:17:06Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-10T13:00:13Z"
-    },
-    {
-        "id": "evt_createyourowndestiny_sat19dec20",
-        "title": "create your own destiny",
+        "id": "evt_foundersmixerraipur_sat19dec20",
+        "title": "Founders Mixer (Raipur)",
         "date": "Sat, 19 Dec 2026",
         "time": "Evening onwards",
-        "venue": "Raipur, Raipur Raipur",
+        "venue": "Kursi Cowork, Raipur 3rd Floor, LK Logistics and Corporate Park, Raipur",
         "price": "Book on AllEvents",
         "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8wOGFlNWE3YjYwZjJiNTIwNTczMDQ2NzZiZmY0NTZhNDEzY2NiYTRhMDY1YjkwNTAzY2M1NTc2ZDI4NmFmOTYwLXJpbWctdzEyMDAtaDY2OS1kY2Y4YzhmOC1nbWlyP3Y9MTc5NjMxNzk0Nw.avif",
-        "link": "https://allevents.in/raipur/create-your-own-destiny/200031200913827",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjE2ODdjMjUwOWQxLmpwZw.avif",
+        "link": "https://allevents.in/raipur/founders-mixer-raipur-tickets/80009080032387",
         "category": "Shows",
         "tag": "week",
-        "description": "Live event at Raipur, Raipur Raipur: 'create your own destiny'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
+        "description": "Live event at Kursi Cowork, Raipur 3rd Floor, LK Logistics and Corporate Park, Raipur: 'Founders Mixer (Raipur)'. Get tickets directly on AllEvents.",
+        "verification_status": "NEW",
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
-        "first_seen_at": "2026-12-04T09:34:52Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-08T01:00:13Z"
-    },
-    {
-        "id": "evt_farewellanentropyofseperation_sun20dec20",
-        "title": "FAREWELL - AN ENTROPY OF SEPERATION",
-        "date": "Sun, 20 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Manch Auditorium, Zora The Mall, Raipur NH-6, Opposite Agriculture College, Serikhedi, Jora, Raipur",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8zNzdlMjMzMC1mMGUwLTExZjEtODEzMy0wM2U0MWQ1M2ZlZmQtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NjQ5ODEyMQ.avif",
-        "link": "https://allevents.in/raipur/farewell-an-entropy-of-seperation/3900031091667404",
-        "category": "Shows",
-        "tag": "week",
-        "description": "Live event at Manch Auditorium, Zora The Mall, Raipur NH-6, Opposite Agriculture College, Serikhedi, Jora, Raipur: 'FAREWELL - AN ENTROPY OF SEPERATION'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
-        "first_seen_at": "2026-11-22T01:07:06Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-08T01:00:13Z"
-    },
-    {
-        "id": "evt_90snostalgiaftdjmosh_thu10dec20",
-        "title": "90s Nostalgia ft. DJ Mosh",
-        "date": "Thu, 10 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Underdoggs, Raipur Shop No.401, 4th Floor, Pandri, Ward No.28, City Centre Mall, Raipur",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvNDM5NmMxOTAtZjBlMC0xMWYxLTgxMzMtMDNlNDFkNTNmZWZkLXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTY0OTgxNDI.avif",
-        "link": "https://allevents.in/raipur/90s-nostalgia-ft-dj-mosh/3900031221596242",
-        "category": "Clubs",
-        "tag": "week",
-        "description": "Live event at Underdoggs, Raipur Shop No.401, 4th Floor, Pandri, Ward No.28, City Centre Mall, Raipur: '90s Nostalgia ft. DJ Mosh'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
-        "first_seen_at": "2026-12-05T20:16:24Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-08T01:00:13Z"
+        "first_seen_at": "2026-12-08T04:11:11Z",
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-08T16:11:11Z"
     },
     {
         "id": "evt_raipurglobalsolarexpocgeastindia_fri08jan20",
@@ -336,8 +236,168 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-04T09:34:52Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-10T13:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-11T04:11:11Z"
+    },
+    {
+        "id": "evt_bollydripsaturdayftdjmosh_sat12dec20",
+        "title": "Bolly-Drip Saturday ft. DJ Mosh",
+        "date": "Sat, 12 Dec 2026",
+        "time": "Evening onwards",
+        "venue": "Underdoggs, Raipur Shop No.401, 4th Floor, Pandri, Ward No.28, City Centre Mall, Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy84Zjc0MjU3MC1mMjVkLTExZjEtOTU3MS0xNzAzOTVjODY3OTEtcmltZy13MTIwMC1oNjAwLWRjOTgwODA4LWdtaXIuanBnP3Y9MTc5NjY2MTkwNw.avif",
+        "link": "https://allevents.in/raipur/bolly-drip-saturday-ft-dj-mosh/3900031239033808",
+        "category": "Clubs",
+        "tag": "week",
+        "description": "Live event at Underdoggs, Raipur Shop No.401, 4th Floor, Pandri, Ward No.28, City Centre Mall, Raipur: 'Bolly-Drip Saturday ft. DJ Mosh'. Get tickets directly on AllEvents.",
+        "verification_status": "NEW",
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2026-12-08T04:11:11Z",
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-08T16:11:11Z"
+    },
+    {
+        "id": "evt_farewellanentropyofseperation_sun20dec20",
+        "title": "FAREWELL - AN ENTROPY OF SEPERATION",
+        "date": "Sun, 20 Dec 2026",
+        "time": "Evening onwards",
+        "venue": "Manch Auditorium, Zora The Mall, Raipur NH-6, Opposite Agriculture College, Serikhedi, Jora, Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8zNzdlMjMzMC1mMGUwLTExZjEtODEzMy0wM2U0MWQ1M2ZlZmQtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NjQ5ODEyMQ.avif",
+        "link": "https://allevents.in/raipur/farewell-an-entropy-of-seperation/3900031091667404",
+        "category": "Shows",
+        "tag": "week",
+        "description": "Live event at Manch Auditorium, Zora The Mall, Raipur NH-6, Opposite Agriculture College, Serikhedi, Jora, Raipur: 'FAREWELL - AN ENTROPY OF SEPERATION'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2026-11-22T01:07:06Z",
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-08T16:11:11Z"
+    },
+    {
+        "id": "evt_premierschoolsexhibitionraipur_sat23jan20",
+        "title": "Premier Schools Exhibition , Raipur",
+        "date": "Sat, 23 Jan 2027",
+        "time": "Evening onwards",
+        "venue": "Raipur VIP Chowk, Raipur Currency Tower Shop GE road, Infront, VIP Rd",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8wMjkxNDBlYTMzOTZiNDZjZDhlMzlhMDJhMGNjMzc0ZDRjZDFjMTg0ZTZlNjVjMjFiM2Y0YzQwODMzMDFhZDY0LXJpbWctdzEyMDAtaDYyOC1kY2I4MTg1OC1nbWlyP3Y9MTc5MzM0MDI4MQ.avif",
+        "link": "https://allevents.in/raipur/premier-schools-exhibition-raipur/200030937769942",
+        "category": "Culture",
+        "tag": "week",
+        "description": "Live event at Raipur VIP Chowk, Raipur Currency Tower Shop GE road, Infront, VIP Rd: 'Premier Schools Exhibition , Raipur'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "SPARSE",
+        "check_interval_hours": 72,
+        "first_seen_at": "2026-11-04T14:32:55Z",
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-11T04:11:11Z"
+    },
+    {
+        "id": "evt_tarunsahariyalive_sat09jan20",
+        "title": "Tarun Sahariya Live",
+        "date": "Sat, 09 Jan 2027",
+        "time": "Evening onwards",
+        "venue": "Venue To Be Announced",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9lNTZmZWEyMC1mMGMwLTExZjEtOGY2OC0yNWIzNmVlNDY3MDQtcmltZy13MTIwMC1oNjAwLWRjZjhkODA4LWdtaXIuanBnP3Y9MTc5NjQ4NDY5Nw.avif",
+        "link": "https://allevents.in/raipur/tarun-sahariya-live/3900031220050037",
+        "category": "Shows",
+        "tag": "week",
+        "description": "Live event at Venue To Be Announced: 'Tarun Sahariya Live'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "SPARSE",
+        "check_interval_hours": 72,
+        "first_seen_at": "2026-12-05T20:16:24Z",
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-11T04:11:11Z"
+    },
+    {
+        "id": "evt_mukulsharmaliveapoetryampstoryte_sun27dec20",
+        "title": "Mukul Sharma Live - A Poetry &amp; Storytelling Show",
+        "date": "Sun, 27 Dec 2026",
+        "time": "Evening onwards",
+        "venue": "Venue To Be Announced",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8zNTQ0ZDhiMC1kZThmLTExZjEtYTdiZS0yOThiNWMwZWY1YjEtcmltZy13MTIwMC1oNjAwLWRjZjhlOGQ4LWdtaXIuanBnP3Y9MTc5NDQ4NDI5OQ.avif",
+        "link": "https://allevents.in/raipur/mukul-sharma-live-a-poetry-and-storytelling-show/3900030974549402",
+        "category": "Shows",
+        "tag": "week",
+        "description": "Live event at Venue To Be Announced: 'Mukul Sharma Live - A Poetry &amp; Storytelling Show'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "SPARSE",
+        "check_interval_hours": 72,
+        "first_seen_at": "2026-11-05T17:17:06Z",
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-11T04:11:11Z"
+    },
+    {
+        "id": "evt_createyourowndestiny_sat19dec20",
+        "title": "create your own destiny",
+        "date": "Sat, 19 Dec 2026",
+        "time": "Evening onwards",
+        "venue": "Raipur, Raipur Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8wOGFlNWE3YjYwZjJiNTIwNTczMDQ2NzZiZmY0NTZhNDEzY2NiYTRhMDY1YjkwNTAzY2M1NTc2ZDI4NmFmOTYwLXJpbWctdzEyMDAtaDY2OS1kY2Y4YzhmOC1nbWlyP3Y9MTc5NjMxNzk0Nw.avif",
+        "link": "https://allevents.in/raipur/create-your-own-destiny/200031200913827",
+        "category": "Shows",
+        "tag": "week",
+        "description": "Live event at Raipur, Raipur Raipur: 'create your own destiny'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2026-12-04T09:34:52Z",
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-08T16:11:11Z"
+    },
+    {
+        "id": "evt_90snostalgiaftdjmosh_thu10dec20",
+        "title": "90s Nostalgia ft. DJ Mosh",
+        "date": "Thu, 10 Dec 2026",
+        "time": "Evening onwards",
+        "venue": "Underdoggs, Raipur Shop No.401, 4th Floor, Pandri, Ward No.28, City Centre Mall, Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvNDM5NmMxOTAtZjBlMC0xMWYxLTgxMzMtMDNlNDFkNTNmZWZkLXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTY0OTgxNDI.avif",
+        "link": "https://allevents.in/raipur/90s-nostalgia-ft-dj-mosh/3900031221596242",
+        "category": "Clubs",
+        "tag": "week",
+        "description": "Live event at Underdoggs, Raipur Shop No.401, 4th Floor, Pandri, Ward No.28, City Centre Mall, Raipur: '90s Nostalgia ft. DJ Mosh'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "HIGH",
+        "check_interval_hours": 2,
+        "first_seen_at": "2026-12-05T20:16:24Z",
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-08T06:11:11Z"
+    },
+    {
+        "id": "evt_5thraipurphotovideoprintimaginga_fri08jan20",
+        "title": "5th Raipur Photo Video Print Imaging &amp; Computer Expo",
+        "date": "Fri, 08 Jan 2027",
+        "time": "10:00 AM onwards",
+        "venue": "Igkv Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy80MjhjM2M0N2ZjNjFhZDlhY2RiMGM3YzYyOTYyYTg1MjM4M2ZmMmQ2MTYwZjdkM2IxZDI5MjA4MzJjMDQyYTQ3LXJpbWctdzc2OC1oOTYwLWRjZjhmOGY4LWdtaXI_dj0xNzk2NjY0MDA1.avif",
+        "link": "https://allevents.in/raipur/5th-raipur-photo-video-print-imaging-and-computer-expo/200031239143205",
+        "category": "Culture",
+        "tag": "week",
+        "description": "Live event at Igkv Raipur: '5th Raipur Photo Video Print Imaging &amp; Computer Expo'. Get tickets directly on AllEvents.",
+        "verification_status": "NEW",
+        "freshness_tier": "SPARSE",
+        "check_interval_hours": 72,
+        "first_seen_at": "2026-12-08T04:11:11Z",
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-11T04:11:11Z"
     },
     {
         "id": "evt_blahblahlastnight_thu31dec20",
@@ -356,8 +416,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-26T03:27:19Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-10T13:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-11T04:11:11Z"
     },
     {
         "id": "evt_indiandesignerhaatexhibition_sat26dec20",
@@ -376,8 +436,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-21T18:59:47Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-10T13:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-11T04:11:11Z"
     },
     {
         "id": "evt_oshojainmeregharchaloindiatour_sun07feb20",
@@ -396,8 +456,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-10-17T20:25:51Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-10T13:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-11T04:11:11Z"
     },
     {
         "id": "evt_boriyakalaplotes_thu04mar20",
@@ -416,8 +476,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-06T16:41:24Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-10T13:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-11T04:11:11Z"
     },
     {
         "id": "evt_jayparap_fri02apr20",
@@ -436,8 +496,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-29T17:36:47Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-10T13:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-11T04:11:11Z"
     },
     {
         "id": "evt_acereflectraipur_thu10jun20",
@@ -456,8 +516,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-24T02:05:58Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-10T13:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-11T04:11:11Z"
     },
     {
         "id": "evt_chhattisgarhcomedytourftvivekvid_upcomingev",
@@ -476,8 +536,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-18T20:19:37Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-08T01:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-08T16:11:11Z"
     },
     {
         "id": "evt_mukulsharmaliveapoetrystorytelli_upcomingev",
@@ -496,28 +556,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-12T19:47:08Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-08T01:00:13Z"
-    },
-    {
-        "id": "evt_screeningofabudhabigrandprixatun_upcomingev",
-        "title": "Screening of Abu Dhabi Grand Prix at Underdoggs Raipur",
-        "date": "Upcoming Event",
-        "time": "Evening onwards",
-        "venue": "Raipur, Chhattisgarh",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-az.allevents.in/events3/banners/9651b950-ef26-11f1-8f68-25b36ee46704-rimg-w1200-h674-dc080828-gmir.png?v=1796308443",
-        "link": "https://allevents.in/raipur/screening-of-abu-dhabi-grand-prix-at-underdoggs-raipur/4100031200164004",
-        "category": "Sports",
-        "tag": "week",
-        "description": "Live event at Raipur, Chhattisgarh: 'Screening of Abu Dhabi Grand Prix at Underdoggs Raipur'. Tickets available on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
-        "first_seen_at": "2026-12-06T20:16:38Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-08T01:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-08T16:11:11Z"
     },
     {
         "id": "evt_11poolofferatunderdoggsraipur_upcomingev",
@@ -536,8 +576,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-08T01:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-08T16:11:11Z"
     },
     {
         "id": "evt_fakeresignationparty_upcomingev",
@@ -556,8 +596,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-08T01:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-08T16:11:11Z"
     },
     {
         "id": "evt_exkishaadi_upcomingev",
@@ -576,8 +616,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-08T01:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-08T16:11:11Z"
     },
     {
         "id": "evt_saturdayglamwithyogeshrawat_upcomingev",
@@ -596,8 +636,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T22:32:52Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-08T01:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-08T16:11:11Z"
     },
     {
         "id": "evt_manchesterunitedvstottenhamhotsp_upcomingev",
@@ -616,8 +656,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-08T01:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-08T16:11:11Z"
     },
     {
         "id": "evt_raaserang_upcomingev",
@@ -636,8 +676,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-08T01:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-08T16:11:11Z"
     },
     {
         "id": "evt_royalgarbaraipur_upcomingev",
@@ -656,7 +696,7 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T16:51:40Z",
-        "last_verified_at": "2026-12-07T13:00:13Z",
-        "next_check_due": "2026-12-08T01:00:13Z"
+        "last_verified_at": "2026-12-08T04:11:11Z",
+        "next_check_due": "2026-12-08T16:11:11Z"
     }
 ]
