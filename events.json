@@ -7,7 +7,7 @@
         "venue": "Pandit Dindayal Upadhyay Auditorium, Raipur Near Science College Auditorium, Great Eastern Road, Raipur",
         "price": "Book on AllEvents",
         "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy84MmM5MzIyMC1mMjVkLTExZjEtOTU3MS0xNzAzOTVjODY3OTEtcmltZy13MTIwMC1oNjAwLWRjNTgwODA4LWdtaXIuanBnP3Y9MTc5NjY2MTg4Ng.avif",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8wMjg0MjIwMC1mN2Y4LTExZjEtOTRjMi0xNzM1MDM0ZTk4Y2YtcmltZy13MTIwMC1oNjAwLWRjNTgwODA4LWdtaXIuanBnP3Y9MTc5NzI3Nzk5OQ.avif",
         "link": "https://allevents.in/raipur/humare-ram-raipur/3900031005414823",
         "category": "Shows",
         "tag": "week",
@@ -16,8 +16,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-09T05:51:22Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T17:51:08Z"
     },
     {
         "id": "evt_christmascarnivalatentarticaseaw_wed23dec20",
@@ -36,8 +36,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-13T21:14:14Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T17:51:08Z"
     },
     {
         "id": "evt_newyeareve_thu31dec20",
@@ -52,12 +52,12 @@
         "category": "Shows",
         "tag": "week",
         "description": "Live event at Muhurat Resort, Raipur Ring Road No -3, Chowk, near Rosebey Green Society, opp. Brothers Dhaba, Pirda-2, Raipur 493111: 'NEW YEAR EVE'. Get tickets directly on AllEvents.",
-        "verification_status": "NEW",
+        "verification_status": "CONFIRMED",
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-15T11:56:09Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-18T11:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-19T05:51:08Z"
     },
     {
         "id": "evt_hirathegreatchhattisgarhrun2026_sun20dec20",
@@ -76,8 +76,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-06T16:41:24Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T17:51:08Z"
     },
     {
         "id": "evt_kiss26goodbyenewyearseve2027_thu31dec20",
@@ -96,8 +96,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-11T23:11:39Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-18T11:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-19T05:51:08Z"
     },
     {
         "id": "evt_chhattisgarhcomedytourftvivekvid_sun20dec20",
@@ -116,8 +116,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-18T20:19:37Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T17:51:08Z"
     },
     {
         "id": "evt_bollydripsaturdayftdjmosh_sat19dec20",
@@ -132,12 +132,12 @@
         "category": "Clubs",
         "tag": "week",
         "description": "Live event at Underdoggs, Raipur Shop No.401, 4th Floor, Pandri, Ward No.28, City Centre Mall, Raipur: 'Bolly-Drip Saturday ft. DJ Mosh'. Get tickets directly on AllEvents.",
-        "verification_status": "NEW",
+        "verification_status": "CONFIRMED",
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-15T11:56:09Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T17:51:08Z"
     },
     {
         "id": "evt_thegreatchhattisgarhrun2026_sun20dec20",
@@ -156,8 +156,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-25T08:04:05Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T17:51:08Z"
     },
     {
         "id": "evt_kiss26goodbye_thu31dec20",
@@ -176,8 +176,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-10T09:20:29Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-18T11:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-19T05:51:08Z"
     },
     {
         "id": "evt_5thraipurphotovideoprintimaginga_fri08jan20",
@@ -196,8 +196,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-08T04:11:11Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-18T11:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-19T05:51:08Z"
     },
     {
         "id": "evt_raipurcomedyfestival_sun20dec20",
@@ -216,8 +216,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T17:51:08Z"
     },
     {
         "id": "evt_sevenvowsaholisticweddingexhibit_thu24dec20",
@@ -236,8 +236,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T17:51:08Z"
     },
     {
         "id": "evt_resolution2027india_thu31dec20",
@@ -256,8 +256,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-18T11:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-19T05:51:08Z"
     },
     {
         "id": "evt_bollywoodtrivianight_fri18dec20",
@@ -272,12 +272,12 @@
         "category": "Clubs",
         "tag": "week",
         "description": "Live event at Underdoggs, Devendra Nagar, Raipur, Raipur Devendra Nagar: 'Bollywood Trivia Night'. Get tickets directly on AllEvents.",
-        "verification_status": "NEW",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "HIGH",
+        "check_interval_hours": 2,
         "first_seen_at": "2026-12-15T11:56:09Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T07:51:08Z"
     },
     {
         "id": "evt_imaaratexpo_wed16dec20",
@@ -296,18 +296,18 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-11-24T13:29:46Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T13:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T07:51:08Z"
     },
     {
-        "id": "evt_founderinvestorconnectraipur_sat19dec20",
+        "id": "evt_founderinvestorconnectraipur_sun20dec20",
         "title": "FOUNDER INVESTOR CONNECT – RAIPUR",
-        "date": "Sat, 19 Dec 2026",
+        "date": "Sun, 20 Dec 2026",
         "time": "Evening onwards",
         "venue": "Business Incubation Centre, Raipur",
         "price": "Book on AllEvents",
         "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjIwMTVmZTc4MjZhLmpwZw.avif",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjIxNjllYjRkMTNkLmpwZw.avif",
         "link": "https://allevents.in/raipur/founder-investor-connect-raipur-tickets/80001008787800",
         "category": "Shows",
         "tag": "week",
@@ -315,9 +315,9 @@
         "verification_status": "NEW",
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
-        "first_seen_at": "2026-12-15T11:56:09Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "first_seen_at": "2026-12-16T05:51:08Z",
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T17:51:08Z"
     },
     {
         "id": "evt_aisekaisebyamittandon_fri15jan20",
@@ -332,12 +332,12 @@
         "category": "Shows",
         "tag": "week",
         "description": "Live event at MAIC Auditorium, Raipur Maharaja Agrasen International College, Samta Colony, Sri Ramnath Bhimsen Marg, Amapara, Raipur: 'Aise Kaise by Amit Tandon'. Get tickets directly on AllEvents.",
-        "verification_status": "NEW",
+        "verification_status": "CONFIRMED",
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-15T11:56:09Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-18T11:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-19T05:51:08Z"
     },
     {
         "id": "evt_raipurglobalsolarexpocgeastindia_fri08jan20",
@@ -356,28 +356,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-04T09:34:52Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-18T11:56:09Z"
-    },
-    {
-        "id": "evt_foundersmixerraipur_sat19dec20",
-        "title": "Founders Mixer (Raipur)",
-        "date": "Sat, 19 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Kursi Cowork, Raipur 3rd Floor, LK Logistics and Corporate Park, Raipur",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjE2ODdjMjUwOWQxLmpwZw.avif",
-        "link": "https://allevents.in/raipur/founders-mixer-raipur-tickets/80009080032387",
-        "category": "Shows",
-        "tag": "week",
-        "description": "Live event at Kursi Cowork, Raipur 3rd Floor, LK Logistics and Corporate Park, Raipur: 'Founders Mixer (Raipur)'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
-        "first_seen_at": "2026-12-08T04:11:11Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-19T05:51:08Z"
     },
     {
         "id": "evt_premierschoolsexhibitionraipur_sat23jan20",
@@ -396,8 +376,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-04T14:32:55Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-18T11:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-19T05:51:08Z"
     },
     {
         "id": "evt_mukulsharmaliveapoetryampstoryte_sun27dec20",
@@ -416,8 +396,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-05T17:17:06Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T17:51:08Z"
     },
     {
         "id": "evt_farewellanentropyofseperation_sun20dec20",
@@ -436,8 +416,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-22T01:07:06Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T17:51:08Z"
     },
     {
         "id": "evt_tarunsahariyalive_sat09jan20",
@@ -456,28 +436,28 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-05T20:16:24Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-18T11:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-19T05:51:08Z"
     },
     {
-        "id": "evt_indiandesignerhaatexhibition_sat26dec20",
-        "title": "Indian Designer Haat Exhibition",
-        "date": "Sat, 26 Dec 2026",
+        "id": "evt_foundersmixerraipur_sat19dec20",
+        "title": "Founders Mixer (Raipur)",
+        "date": "Sat, 19 Dec 2026",
         "time": "Evening onwards",
-        "venue": "Hotel Babylon Inn, Jail Road, near Gobind Singh Square, Devendra Nagar, Raipur",
+        "venue": "Kursi Cowork, Raipur 3rd Floor, LK Logistics and Corporate Park, Raipur",
         "price": "Book on AllEvents",
         "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjAxNzNhMDAzMDc0LmpwZw.avif",
-        "link": "https://allevents.in/raipur/indian-designer-haat-exhibition-tickets/80002076705074",
-        "category": "Culture",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjE2ODdjMjUwOWQxLmpwZw.avif",
+        "link": "https://allevents.in/raipur/founders-mixer-raipur-tickets/80009080032387",
+        "category": "Shows",
         "tag": "week",
-        "description": "Live event at Hotel Babylon Inn, Jail Road, near Gobind Singh Square, Devendra Nagar, Raipur: 'Indian Designer Haat Exhibition'. Get tickets directly on AllEvents.",
+        "description": "Live event at Kursi Cowork, Raipur 3rd Floor, LK Logistics and Corporate Park, Raipur: 'Founders Mixer (Raipur)'. Get tickets directly on AllEvents.",
         "verification_status": "CONFIRMED",
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
-        "first_seen_at": "2026-11-21T18:59:47Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "first_seen_at": "2026-12-08T04:11:11Z",
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T17:51:08Z"
     },
     {
         "id": "evt_vibetheory_thu31dec20",
@@ -496,8 +476,28 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-11T05:41:53Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-18T11:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-19T05:51:08Z"
+    },
+    {
+        "id": "evt_indiandesignerhaatexhibition_sat26dec20",
+        "title": "Indian Designer Haat Exhibition",
+        "date": "Sat, 26 Dec 2026",
+        "time": "Evening onwards",
+        "venue": "Hotel Babylon Inn, Jail Road, near Gobind Singh Square, Devendra Nagar, Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjAxNzNhMDAzMDc0LmpwZw.avif",
+        "link": "https://allevents.in/raipur/indian-designer-haat-exhibition-tickets/80002076705074",
+        "category": "Culture",
+        "tag": "week",
+        "description": "Live event at Hotel Babylon Inn, Jail Road, near Gobind Singh Square, Devendra Nagar, Raipur: 'Indian Designer Haat Exhibition'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2026-11-21T18:59:47Z",
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T17:51:08Z"
     },
     {
         "id": "evt_blahblahlastnight_thu31dec20",
@@ -516,8 +516,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-26T03:27:19Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-18T11:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-19T05:51:08Z"
     },
     {
         "id": "evt_steelpowercementminingnationalex_thu02dec20",
@@ -532,12 +532,12 @@
         "category": "Culture",
         "tag": "week",
         "description": "Live event at Science College Auditorium, Raipur, Raipur 6JX2+FHG, Great Eastern Rd, Amanaka: 'Steel, Power, Cement, Mining National Expo'. Get tickets directly on AllEvents.",
-        "verification_status": "NEW",
+        "verification_status": "CONFIRMED",
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-15T11:56:09Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-18T11:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-19T05:51:08Z"
     },
     {
         "id": "evt_oshojainmeregharchaloindiatour_sun07feb20",
@@ -556,8 +556,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-10-17T20:25:51Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-18T11:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-19T05:51:08Z"
     },
     {
         "id": "evt_boriyakalaplotes_thu04mar20",
@@ -576,8 +576,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-06T16:41:24Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-18T11:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-19T05:51:08Z"
     },
     {
         "id": "evt_acereflectraipur_thu10jun20",
@@ -596,8 +596,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-11-24T02:05:58Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-18T11:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-19T05:51:08Z"
     },
     {
         "id": "evt_chhattisgarhcomedytourftvivekvid_upcomingev",
@@ -616,8 +616,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-18T20:19:37Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T17:51:08Z"
     },
     {
         "id": "evt_mukulsharmaliveapoetrystorytelli_upcomingev",
@@ -636,8 +636,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-11-12T19:47:08Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T17:51:08Z"
     },
     {
         "id": "evt_11poolofferatunderdoggsraipur_upcomingev",
@@ -656,8 +656,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T17:51:08Z"
     },
     {
         "id": "evt_fakeresignationparty_upcomingev",
@@ -676,8 +676,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T17:51:08Z"
     },
     {
         "id": "evt_exkishaadi_upcomingev",
@@ -696,8 +696,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T17:51:08Z"
     },
     {
         "id": "evt_saturdayglamwithyogeshrawat_upcomingev",
@@ -716,8 +716,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T22:32:52Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T17:51:08Z"
     },
     {
         "id": "evt_manchesterunitedvstottenhamhotsp_upcomingev",
@@ -736,8 +736,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T17:51:08Z"
     },
     {
         "id": "evt_raaserang_upcomingev",
@@ -756,8 +756,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T17:51:08Z"
     },
     {
         "id": "evt_royalgarbaraipur_upcomingev",
@@ -776,7 +776,7 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T16:51:40Z",
-        "last_verified_at": "2026-12-15T11:56:09Z",
-        "next_check_due": "2026-12-15T23:56:09Z"
+        "last_verified_at": "2026-12-16T05:51:08Z",
+        "next_check_due": "2026-12-16T17:51:08Z"
     }
 ]
