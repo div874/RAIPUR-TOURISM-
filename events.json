@@ -16,8 +16,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-19T05:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-19T09:48:27Z"
     },
     {
         "id": "evt_eclipse27_thu31dec20",
@@ -36,8 +36,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-19T05:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-19T09:48:27Z"
     },
     {
         "id": "evt_christmascarnivalatentarticaseaw_wed23dec20",
@@ -56,8 +56,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-19T05:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-19T09:48:27Z"
     },
     {
         "id": "evt_newyeareve_thu31dec20",
@@ -76,8 +76,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-19T05:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-19T09:48:27Z"
     },
     {
         "id": "evt_kiss26goodbyenewyearseve2027_thu31dec20",
@@ -96,8 +96,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-19T05:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-19T09:48:27Z"
     },
     {
         "id": "evt_kiss26goodbye_thu31dec20",
@@ -116,8 +116,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-19T05:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-19T09:48:27Z"
     },
     {
         "id": "evt_hirathegreatchhattisgarhrun2026_sun20dec20",
@@ -136,8 +136,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-18T19:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-18T23:48:27Z"
     },
     {
         "id": "evt_chhattisgarhcomedytourftvivekvid_sun20dec20",
@@ -156,8 +156,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-18T19:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-18T23:48:27Z"
     },
     {
         "id": "evt_thegreatchhattisgarhrun2026_sun20dec20",
@@ -176,8 +176,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-18T19:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-18T23:48:27Z"
     },
     {
         "id": "evt_bollydripsaturdayftdjmosh_sat19dec20",
@@ -196,8 +196,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-18T19:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-18T23:48:27Z"
     },
     {
         "id": "evt_5thraipurphotovideoprintimaginga_fri08jan20",
@@ -216,8 +216,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-21T17:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-21T21:48:27Z"
     },
     {
         "id": "evt_ramnamiannualbigfair2027_sun17jan20",
@@ -236,8 +236,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-21T17:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-21T21:48:27Z"
     },
     {
         "id": "evt_resolution2027india_thu31dec20",
@@ -256,8 +256,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-19T05:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-19T09:48:27Z"
     },
     {
         "id": "evt_raipurcomedyfestival_sun20dec20",
@@ -276,8 +276,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-18T19:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-18T23:48:27Z"
     },
     {
         "id": "evt_sevenvowsaholisticweddingexhibit_thu24dec20",
@@ -296,28 +296,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-19T05:36:30Z"
-    },
-    {
-        "id": "evt_bollywoodtrivianight_fri18dec20",
-        "title": "Bollywood Trivia Night",
-        "date": "Fri, 18 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Underdoggs, Devendra Nagar, Raipur, Raipur Devendra Nagar",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy8zMzNlY2M3MC1mN2RlLTExZjEtYmJmYS1hOWZkM2I4NjFkYjUtcmltZy13MTIwMC1oNjc0LWRjMDg0ODE4LWdtaXIucG5nP3Y9MTc5NzI2NjkxNA.avif",
-        "link": "https://allevents.in/raipur/bollywood-trivia-night/4100031291974034",
-        "category": "Clubs",
-        "tag": "week",
-        "description": "Live event at Underdoggs, Devendra Nagar, Raipur, Raipur Devendra Nagar: 'Bollywood Trivia Night'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "HIGH",
-        "check_interval_hours": 2,
-        "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-18T19:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-19T09:48:27Z"
     },
     {
         "id": "evt_screeningofarsenalvsmanchesterun_sun20dec20",
@@ -336,8 +316,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-18T19:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-18T23:48:27Z"
     },
     {
         "id": "evt_elevarafoundercircleraipur2026_sun20dec20",
@@ -356,8 +336,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-18T19:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-18T23:48:27Z"
     },
     {
         "id": "evt_screeningofliverpoolvstottenhamh_sat19dec20",
@@ -376,8 +356,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-18T19:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-18T23:48:27Z"
     },
     {
         "id": "evt_aisekaisebyamittandon_fri15jan20",
@@ -396,8 +376,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-21T17:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-21T21:48:27Z"
     },
     {
         "id": "evt_premierschoolsexhibitionraipur_sat23jan20",
@@ -416,8 +396,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-21T17:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-21T21:48:27Z"
     },
     {
         "id": "evt_tarunsahariyalive_sat09jan20",
@@ -436,8 +416,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-21T17:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-21T21:48:27Z"
     },
     {
         "id": "evt_indiandesignershaatfashionamplif_sat26dec20",
@@ -456,8 +436,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-19T05:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-19T09:48:27Z"
     },
     {
         "id": "evt_mukulsharmaliveapoetryampstoryte_sun27dec20",
@@ -476,8 +456,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-19T05:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-19T09:48:27Z"
     },
     {
         "id": "evt_farewellanentropyofseperation_sun20dec20",
@@ -496,8 +476,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-18T19:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-18T23:48:27Z"
     },
     {
         "id": "evt_foundersmixerraipur_sat19dec20",
@@ -516,8 +496,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-18T19:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-18T23:48:27Z"
     },
     {
         "id": "evt_indiandesignerhaatexhibition_sat26dec20",
@@ -536,8 +516,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-19T05:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-19T09:48:27Z"
     },
     {
         "id": "evt_blahblahlastnight_thu31dec20",
@@ -556,8 +536,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-19T05:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-19T09:48:27Z"
     },
     {
         "id": "evt_vibetheory_thu31dec20",
@@ -576,8 +556,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-19T05:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-19T09:48:27Z"
     },
     {
         "id": "evt_steelpowercementminingnationalex_thu02dec20",
@@ -596,8 +576,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-21T17:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-21T21:48:27Z"
     },
     {
         "id": "evt_createyourowndestiny_sat19dec20",
@@ -612,12 +592,12 @@
         "category": "Shows",
         "tag": "week",
         "description": "Live event at Raipur, Chhattisgarh: 'create your own destiny'. Get tickets directly on AllEvents.",
-        "verification_status": "NEW",
+        "verification_status": "CONFIRMED",
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-18T17:36:30Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-18T19:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-18T23:48:27Z"
     },
     {
         "id": "evt_oshojainmeregharchaloindiatour_sun07feb20",
@@ -636,28 +616,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-21T17:36:30Z"
-    },
-    {
-        "id": "evt_swadeshimelaraipur_fri18dec20",
-        "title": "Swadeshi mela Raipur",
-        "date": "Fri, 18 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Science College Ground, raipur",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy85YzM5MTU1ZTRlZmM2ZTc3MWM3NTc5ZjYzZTc2N2FjODI3NjI3NjU2MDI4OWQ0NmNlYTk4ZDk3ZTIzOWRhZWNkLXJpbWctdzk4MS1oMTMzNy1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzU5NTI5Mw.avif",
-        "link": "https://allevents.in/raipur/swadeshi-mela-raipur/200031319279033",
-        "category": "Shows",
-        "tag": "week",
-        "description": "Live event at Science College Ground, raipur: 'Swadeshi mela Raipur'. Get tickets directly on AllEvents.",
-        "verification_status": "NEW",
-        "freshness_tier": "HIGH",
-        "check_interval_hours": 2,
-        "first_seen_at": "2026-12-18T17:36:30Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-18T19:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-21T21:48:27Z"
     },
     {
         "id": "evt_boriyakalaplotes_thu04mar20",
@@ -676,8 +636,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-21T17:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-21T21:48:27Z"
     },
     {
         "id": "evt_acereflectraipur_thu10jun20",
@@ -696,8 +656,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-21T17:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-21T21:48:27Z"
     },
     {
         "id": "evt_chhattisgarhcomedytourftvivekvid_upcomingev",
@@ -716,8 +676,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-19T05:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-19T09:48:27Z"
     },
     {
         "id": "evt_mukulsharmaliveapoetrystorytelli_upcomingev",
@@ -736,8 +696,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-19T05:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-19T09:48:27Z"
     },
     {
         "id": "evt_11poolofferatunderdoggsraipur_upcomingev",
@@ -756,8 +716,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-19T05:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-19T09:48:27Z"
     },
     {
         "id": "evt_fakeresignationparty_upcomingev",
@@ -776,8 +736,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-19T05:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-19T09:48:27Z"
     },
     {
         "id": "evt_exkishaadi_upcomingev",
@@ -796,8 +756,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-19T05:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-19T09:48:27Z"
     },
     {
         "id": "evt_saturdayglamwithyogeshrawat_upcomingev",
@@ -816,8 +776,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T22:32:52Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-19T05:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-19T09:48:27Z"
     },
     {
         "id": "evt_manchesterunitedvstottenhamhotsp_upcomingev",
@@ -836,8 +796,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-19T05:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-19T09:48:27Z"
     },
     {
         "id": "evt_raaserang_upcomingev",
@@ -856,8 +816,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-19T05:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-19T09:48:27Z"
     },
     {
         "id": "evt_royalgarbaraipur_upcomingev",
@@ -876,7 +836,7 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T16:51:40Z",
-        "last_verified_at": "2026-12-18T17:36:30Z",
-        "next_check_due": "2026-12-19T05:36:30Z"
+        "last_verified_at": "2026-12-18T21:48:27Z",
+        "next_check_due": "2026-12-19T09:48:27Z"
     }
 ]
