@@ -16,8 +16,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     },
     {
         "id": "evt_eclipse27_thu31dec20",
@@ -36,8 +36,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     },
     {
         "id": "evt_christmascarnivalatentarticaseaw_wed23dec20",
@@ -56,8 +56,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     },
     {
         "id": "evt_newyeareve_thu31dec20",
@@ -76,8 +76,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     },
     {
         "id": "evt_kiss26goodbyenewyearseve2027_thu31dec20",
@@ -96,8 +96,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     },
     {
         "id": "evt_kiss26goodbye_thu31dec20",
@@ -116,8 +116,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     },
     {
         "id": "evt_hirathegreatchhattisgarhrun2026_sun20dec20",
@@ -136,8 +136,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-19T23:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T06:38:06Z"
     },
     {
         "id": "evt_chhattisgarhcomedytourftvivekvid_sun20dec20",
@@ -156,8 +156,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-19T23:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T06:38:06Z"
     },
     {
         "id": "evt_thegreatchhattisgarhrun2026_sun20dec20",
@@ -176,48 +176,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-19T23:06:43Z"
-    },
-    {
-        "id": "evt_bollydripsaturdayftdjmosh_sat19dec20",
-        "title": "Bolly-Drip Saturday ft. DJ Mosh",
-        "date": "Sat, 19 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Underdoggs, Raipur Shop No.401, 4th Floor, Pandri, Ward No.28, City Centre Mall, Raipur",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8wZjJmNjM3MC1mN2Y4LTExZjEtOTRjMi0xNzM1MDM0ZTk4Y2YtcmltZy13MTIwMC1oNjAwLWRjOTgwODA4LWdtaXIuanBnP3Y9MTc5NzI3ODAyMA.avif",
-        "link": "https://allevents.in/raipur/bolly-drip-saturday-ft-dj-mosh/3900031239033808",
-        "category": "Clubs",
-        "tag": "week",
-        "description": "Live event at Underdoggs, Raipur Shop No.401, 4th Floor, Pandri, Ward No.28, City Centre Mall, Raipur: 'Bolly-Drip Saturday ft. DJ Mosh'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "HIGH",
-        "check_interval_hours": 2,
-        "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-19T23:06:43Z"
-    },
-    {
-        "id": "evt_foundersmixerraipur_sat19dec20",
-        "title": "Founders Mixer (Raipur)",
-        "date": "Sat, 19 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Kursi Cowork, Raipur 3rd Floor, LK Logistics and Corporate Park, Raipur",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjE2ODdjMjUwOWQxLmpwZw.avif",
-        "link": "https://allevents.in/raipur/founders-mixer-raipur-tickets/80009080032387",
-        "category": "Shows",
-        "tag": "week",
-        "description": "Live event at Kursi Cowork, Raipur 3rd Floor, LK Logistics and Corporate Park, Raipur: 'Founders Mixer (Raipur)'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "HIGH",
-        "check_interval_hours": 2,
-        "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-19T23:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T06:38:06Z"
     },
     {
         "id": "evt_5thraipurphotovideoprintimaginga_fri08jan20",
@@ -236,88 +196,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-22T21:06:43Z"
-    },
-    {
-        "id": "evt_ramnamiannualbigfair2027_sun17jan20",
-        "title": "Ramnami Annual Big Fair 2027",
-        "date": "Sun, 17 Jan 2027",
-        "time": "Evening onwards",
-        "venue": "Bhatgaon, Chhattīsgarh, Raipur Bhatgaon",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy80OGViYTBmNTJmNjUzYWQ3MjFhZmU0YmIyZWUzZjczNjZlOTBmMjBmZmJhMjY3NDc1ODczNjc3NGRmYzQxOTc4LXJpbWctdzc2OC1oOTYwLWRjZjhmOGY4LWdtaXI_dj0xNzk3NDgyODEx.avif",
-        "link": "https://allevents.in/raipur/ramnami-annual-big-fair-2027/200031309396252",
-        "category": "Culture",
-        "tag": "week",
-        "description": "Live event at Bhatgaon, Chhattīsgarh, Raipur Bhatgaon: 'Ramnami Annual Big Fair 2027'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "SPARSE",
-        "check_interval_hours": 72,
-        "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-22T21:06:43Z"
-    },
-    {
-        "id": "evt_resolution2027india_thu31dec20",
-        "title": "RESOLUTION 2027 INDIA",
-        "date": "Thu, 31 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Venue To Be Announced",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvYjZlZmIwYzAtZDI1OS0xMWYxLTkyZDAtODNiZjQ0ODg0M2EwLXJpbWctdzEyMDAtaDYwMC1kYzA4MDgxOC1nbWlyLmpwZz92PTE3OTMxNDE4Mzk.avif",
-        "link": "https://allevents.in/raipur/resolution-2027-india/3900030707945208",
-        "category": "Shows",
-        "tag": "week",
-        "description": "Live event at Venue To Be Announced: 'RESOLUTION 2027 INDIA'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
-        "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
-    },
-    {
-        "id": "evt_raipurcomedyfestival_sun20dec20",
-        "title": "Raipur Comedy Festival",
-        "date": "Sun, 20 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Venue To Be Announced",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9hYjBlMmZlMC1kN2E3LTExZjEtYWM1YS0wZDVlY2ZkY2NmYTktcmltZy13MTIwMC1oNjAwLWRjMzhiOGY4LWdtaXIuanBnP3Y9MTc5MzcyNTA1NQ.avif",
-        "link": "https://allevents.in/raipur/raipur-comedy-festival/3900030722293502",
-        "category": "Culture",
-        "tag": "week",
-        "description": "Live event at Venue To Be Announced: 'Raipur Comedy Festival'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "HIGH",
-        "check_interval_hours": 2,
-        "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-19T23:06:43Z"
-    },
-    {
-        "id": "evt_sevenvowsaholisticweddingexhibit_thu24dec20",
-        "title": "Seven Vows A Holistic Wedding Exhibition Raipur",
-        "date": "Thu, 24 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Sayaji Raipur, Raipur The Taj Gateway Raipur, Shri Krishna Apartments, Labhandih, Raipur",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8yNjJkNDg5YWZlODIwNWZkODg3MmYwYmIxZTk0YTdmNTU1NDY1NmE2ZGFhMjk0MDVjNmNiYmMwMzAyNjllOWRlLXJpbWctdzExMjctaDYzMy1kYzc3MGYzNC1nbWlyP3Y9MTc3Nzc0NTQxNg.avif",
-        "link": "https://allevents.in/raipur/seven-vows-a-holistic-wedding-exhibition-raipur/200025426016955",
-        "category": "Culture",
-        "tag": "week",
-        "description": "Live event at Sayaji Raipur, Raipur The Taj Gateway Raipur, Shri Krishna Apartments, Labhandih, Raipur: 'Seven Vows A Holistic Wedding Exhibition Raipur'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
-        "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-23T04:38:06Z"
     },
     {
         "id": "evt_elevarafoundercircleraipur2026_sun20dec20",
@@ -336,8 +216,88 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-19T23:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T06:38:06Z"
+    },
+    {
+        "id": "evt_ramnamiannualbigfair2027_sun17jan20",
+        "title": "Ramnami Annual Big Fair 2027",
+        "date": "Sun, 17 Jan 2027",
+        "time": "Evening onwards",
+        "venue": "Bhatgaon, Chhattīsgarh, Raipur Bhatgaon",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy80OGViYTBmNTJmNjUzYWQ3MjFhZmU0YmIyZWUzZjczNjZlOTBmMjBmZmJhMjY3NDc1ODczNjc3NGRmYzQxOTc4LXJpbWctdzc2OC1oOTYwLWRjZjhmOGY4LWdtaXI_dj0xNzk3NDgyODEx.avif",
+        "link": "https://allevents.in/raipur/ramnami-annual-big-fair-2027/200031309396252",
+        "category": "Culture",
+        "tag": "week",
+        "description": "Live event at Bhatgaon, Chhattīsgarh, Raipur Bhatgaon: 'Ramnami Annual Big Fair 2027'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "SPARSE",
+        "check_interval_hours": 72,
+        "first_seen_at": "2026-12-18T00:21:55Z",
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-23T04:38:06Z"
+    },
+    {
+        "id": "evt_resolution2027india_thu31dec20",
+        "title": "RESOLUTION 2027 INDIA",
+        "date": "Thu, 31 Dec 2026",
+        "time": "Evening onwards",
+        "venue": "Venue To Be Announced",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvYjZlZmIwYzAtZDI1OS0xMWYxLTkyZDAtODNiZjQ0ODg0M2EwLXJpbWctdzEyMDAtaDYwMC1kYzA4MDgxOC1nbWlyLmpwZz92PTE3OTMxNDE4Mzk.avif",
+        "link": "https://allevents.in/raipur/resolution-2027-india/3900030707945208",
+        "category": "Shows",
+        "tag": "week",
+        "description": "Live event at Venue To Be Announced: 'RESOLUTION 2027 INDIA'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2026-12-18T00:21:55Z",
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
+    },
+    {
+        "id": "evt_raipurcomedyfestival_sun20dec20",
+        "title": "Raipur Comedy Festival",
+        "date": "Sun, 20 Dec 2026",
+        "time": "Evening onwards",
+        "venue": "Venue To Be Announced",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9hYjBlMmZlMC1kN2E3LTExZjEtYWM1YS0wZDVlY2ZkY2NmYTktcmltZy13MTIwMC1oNjAwLWRjMzhiOGY4LWdtaXIuanBnP3Y9MTc5MzcyNTA1NQ.avif",
+        "link": "https://allevents.in/raipur/raipur-comedy-festival/3900030722293502",
+        "category": "Culture",
+        "tag": "week",
+        "description": "Live event at Venue To Be Announced: 'Raipur Comedy Festival'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "HIGH",
+        "check_interval_hours": 2,
+        "first_seen_at": "2026-12-18T00:21:55Z",
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T06:38:06Z"
+    },
+    {
+        "id": "evt_sevenvowsaholisticweddingexhibit_thu24dec20",
+        "title": "Seven Vows A Holistic Wedding Exhibition Raipur",
+        "date": "Thu, 24 Dec 2026",
+        "time": "Evening onwards",
+        "venue": "Sayaji Raipur, Raipur The Taj Gateway Raipur, Shri Krishna Apartments, Labhandih, Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8yNjJkNDg5YWZlODIwNWZkODg3MmYwYmIxZTk0YTdmNTU1NDY1NmE2ZGFhMjk0MDVjNmNiYmMwMzAyNjllOWRlLXJpbWctdzExMjctaDYzMy1kYzc3MGYzNC1nbWlyP3Y9MTc3Nzc0NTQxNg.avif",
+        "link": "https://allevents.in/raipur/seven-vows-a-holistic-wedding-exhibition-raipur/200025426016955",
+        "category": "Culture",
+        "tag": "week",
+        "description": "Live event at Sayaji Raipur, Raipur The Taj Gateway Raipur, Shri Krishna Apartments, Labhandih, Raipur: 'Seven Vows A Holistic Wedding Exhibition Raipur'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2026-12-18T00:21:55Z",
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     },
     {
         "id": "evt_screeningofarsenalvsmanchesterun_sun20dec20",
@@ -356,28 +316,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-19T23:06:43Z"
-    },
-    {
-        "id": "evt_screeningofliverpoolvstottenhamh_sat19dec20",
-        "title": "Screening of Liverpool vs Tottenham Hotspur",
-        "date": "Sat, 19 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Underdoggs, Devendra Nagar, Raipur, Raipur Devendra Nagar",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9hNTVkYjc1MC1mYTBjLTExZjEtYjY5ZC1iM2U4ZTE0MzBmMjYtcmltZy13MTIwMC1oNjc1LWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NzUwNjc2NA.avif",
-        "link": "https://allevents.in/raipur/screening-of-liverpool-vs-tottenham-hotspur/4100031313346704",
-        "category": "Sports",
-        "tag": "week",
-        "description": "Live event at Underdoggs, Devendra Nagar, Raipur, Raipur Devendra Nagar: 'Screening of Liverpool vs Tottenham Hotspur'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "HIGH",
-        "check_interval_hours": 2,
-        "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-19T23:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T06:38:06Z"
     },
     {
         "id": "evt_aisekaisebyamittandon_fri15jan20",
@@ -396,8 +336,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-22T21:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-23T04:38:06Z"
     },
     {
         "id": "evt_premierschoolsexhibitionraipur_sat23jan20",
@@ -416,8 +356,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-22T21:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-23T04:38:06Z"
     },
     {
         "id": "evt_tarunsahariyalive_sat09jan20",
@@ -436,8 +376,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-22T21:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-23T04:38:06Z"
     },
     {
         "id": "evt_indiandesignershaatfashionamplif_sat26dec20",
@@ -456,8 +396,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     },
     {
         "id": "evt_mukulsharmaliveapoetryampstoryte_sun27dec20",
@@ -476,8 +416,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     },
     {
         "id": "evt_farewellanentropyofseperation_sun20dec20",
@@ -496,8 +436,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-19T23:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T06:38:06Z"
     },
     {
         "id": "evt_indiandesignerhaatexhibition_sat26dec20",
@@ -516,8 +456,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     },
     {
         "id": "evt_blahblahlastnight_thu31dec20",
@@ -536,8 +476,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     },
     {
         "id": "evt_vibetheory_thu31dec20",
@@ -556,8 +496,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     },
     {
         "id": "evt_steelpowercementminingnationalex_thu02dec20",
@@ -576,28 +516,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-22T21:06:43Z"
-    },
-    {
-        "id": "evt_createyourowndestiny_sat19dec20",
-        "title": "create your own destiny",
-        "date": "Sat, 19 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Raipur, Chhattisgarh",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8wOGFlNWE3YjYwZjJiNTIwNTczMDQ2NzZiZmY0NTZhNDEzY2NiYTRhMDY1YjkwNTAzY2M1NTc2ZDI4NmFmOTYwLXJpbWctdzEyMDAtaDY2OS1kY2Y4YzhmOC1nbWlyP3Y9MTc5NzU5NTI3OQ.avif",
-        "link": "https://allevents.in/raipur/create-your-own-destiny/200031200913827",
-        "category": "Shows",
-        "tag": "week",
-        "description": "Live event at Raipur, Chhattisgarh: 'create your own destiny'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "HIGH",
-        "check_interval_hours": 2,
-        "first_seen_at": "2026-12-18T17:36:30Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-19T23:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-23T04:38:06Z"
     },
     {
         "id": "evt_oshojainmeregharchaloindiatour_sun07feb20",
@@ -616,8 +536,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-22T21:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-23T04:38:06Z"
     },
     {
         "id": "evt_boriyakalaplotes_thu04mar20",
@@ -636,8 +556,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-22T21:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-23T04:38:06Z"
     },
     {
         "id": "evt_acereflectraipur_thu10jun20",
@@ -656,8 +576,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-22T21:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-23T04:38:06Z"
     },
     {
         "id": "evt_masoomsharmalive_upcomingev",
@@ -676,8 +596,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-19T11:48:04Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     },
     {
         "id": "evt_chhattisgarhcomedytourftvivekvid_upcomingev",
@@ -696,8 +616,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     },
     {
         "id": "evt_mukulsharmaliveapoetrystorytelli_upcomingev",
@@ -716,8 +636,28 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-18T00:21:55Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
+    },
+    {
+        "id": "evt_screeningofliverpoolvstottenhamh_upcomingev",
+        "title": "Screening of Liverpool vs Tottenham Hotspur",
+        "date": "Upcoming Event",
+        "time": "Evening onwards",
+        "venue": "Raipur, Chhattisgarh",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-az.allevents.in/events9/banners/a55db750-fa0c-11f1-b69d-b3e8e1430f26-rimg-w1200-h675-dc080808-gmir.jpg?v=1797506764",
+        "link": "https://allevents.in/raipur/screening-of-liverpool-vs-tottenham-hotspur/4100031313346704",
+        "category": "Sports",
+        "tag": "week",
+        "description": "Live event at Raipur, Chhattisgarh: 'Screening of Liverpool vs Tottenham Hotspur'. Tickets available on AllEvents.",
+        "verification_status": "NEW",
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2026-12-20T04:38:06Z",
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     },
     {
         "id": "evt_11poolofferatunderdoggsraipur_upcomingev",
@@ -736,8 +676,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     },
     {
         "id": "evt_fakeresignationparty_upcomingev",
@@ -756,8 +696,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     },
     {
         "id": "evt_exkishaadi_upcomingev",
@@ -776,8 +716,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     },
     {
         "id": "evt_saturdayglamwithyogeshrawat_upcomingev",
@@ -796,8 +736,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T22:32:52Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     },
     {
         "id": "evt_manchesterunitedvstottenhamhotsp_upcomingev",
@@ -816,8 +756,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     },
     {
         "id": "evt_raaserang_upcomingev",
@@ -836,8 +776,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     },
     {
         "id": "evt_royalgarbaraipur_upcomingev",
@@ -856,8 +796,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T16:51:40Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     },
     {
         "id": "evt_introductiontoamazons3understand_tue29dec20",
@@ -876,7 +816,7 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-19T11:48:04Z",
-        "last_verified_at": "2026-12-19T21:06:43Z",
-        "next_check_due": "2026-12-20T09:06:43Z"
+        "last_verified_at": "2026-12-20T04:38:06Z",
+        "next_check_due": "2026-12-20T16:38:06Z"
     }
 ]
