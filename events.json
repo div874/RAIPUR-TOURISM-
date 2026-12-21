@@ -16,8 +16,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
     },
     {
         "id": "evt_eclipse27_thu31dec20",
@@ -36,8 +36,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
     },
     {
         "id": "evt_newyeareve_thu31dec20",
@@ -56,8 +56,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
     },
     {
         "id": "evt_christmascarnivalatentarticaseaw_wed23dec20",
@@ -76,8 +76,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T07:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-21T16:50:07Z"
     },
     {
         "id": "evt_kiss26goodbyenewyearseve2027_thu31dec20",
@@ -96,8 +96,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
     },
     {
         "id": "evt_kiss26goodbye_thu31dec20",
@@ -116,8 +116,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
     },
     {
         "id": "evt_5thraipurphotovideoprintimaginga_fri08jan20",
@@ -136,8 +136,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-24T05:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-24T14:50:07Z"
     },
     {
         "id": "evt_ramnamiannualbigfair2027_sun17jan20",
@@ -156,8 +156,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-24T05:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-24T14:50:07Z"
     },
     {
         "id": "evt_resolution2027india_thu31dec20",
@@ -176,8 +176,48 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
+    },
+    {
+        "id": "evt_projectxmaspartyftdjabhay_fri25dec20",
+        "title": "Project X-Mas Party ft. DJ Abhay",
+        "date": "Fri, 25 Dec 2026",
+        "time": "Evening onwards",
+        "venue": "Underdoggs, Raipur Shop No.401, 4th Floor, Pandri, Ward No.28, City Centre Mall, Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy82M2RhODk4MC1mZDMwLTExZjEtYmFhYi05YmUyZGVhNDZlYzItcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5Nzg1MTk3MA.avif",
+        "link": "https://allevents.in/raipur/project-x-mas-party-ft-dj-abhay/3900031344506030",
+        "category": "Clubs",
+        "tag": "week",
+        "description": "Live event at Underdoggs, Raipur Shop No.401, 4th Floor, Pandri, Ward No.28, City Centre Mall, Raipur: 'Project X-Mas Party ft. DJ Abhay'. Get tickets directly on AllEvents.",
+        "verification_status": "NEW",
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2026-12-21T14:50:07Z",
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
+    },
+    {
+        "id": "evt_merryjinglechristmasevespecial_thu24dec20",
+        "title": "Merry Jingle Christmas Eve Special",
+        "date": "Thu, 24 Dec 2026",
+        "time": "Evening onwards",
+        "venue": "Underdoggs, Raipur Shop No.401, 4th Floor, Pandri, Ward No.28, City Centre Mall, Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy83MmJmOGU1MC1mZDMwLTExZjEtYmFhYi05YmUyZGVhNDZlYzItcmltZy13MTIwMC1oNjAwLWRjNTgwODA4LWdtaXIuanBnP3Y9MTc5Nzg1MTk5NQ.avif",
+        "link": "https://allevents.in/raipur/merry-jingle-christmas-eve-special/3900031344506555",
+        "category": "Clubs",
+        "tag": "week",
+        "description": "Live event at Underdoggs, Raipur Shop No.401, 4th Floor, Pandri, Ward No.28, City Centre Mall, Raipur: 'Merry Jingle Christmas Eve Special'. Get tickets directly on AllEvents.",
+        "verification_status": "NEW",
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2026-12-21T14:50:07Z",
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
     },
     {
         "id": "evt_sevenvowsaholisticweddingexhibit_thu24dec20",
@@ -196,8 +236,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
     },
     {
         "id": "evt_aisekaisebyamittandon_fri15jan20",
@@ -216,8 +256,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-24T05:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-24T14:50:07Z"
     },
     {
         "id": "evt_premierschoolsexhibitionraipur_sat23jan20",
@@ -236,8 +276,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-24T05:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-24T14:50:07Z"
     },
     {
         "id": "evt_indiandesignershaatfashionamplif_sat26dec20",
@@ -256,8 +296,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
     },
     {
         "id": "evt_mukulsharmaliveapoetryampstoryte_sun27dec20",
@@ -276,8 +316,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
     },
     {
         "id": "evt_tarunsahariyalive_sat09jan20",
@@ -292,12 +332,12 @@
         "category": "Shows",
         "tag": "week",
         "description": "Live event at Akhada By RCC, Raipur Capital (NOT TOWER, Hotel Babylon, 512, VIP chowk, Jivan Vihar, Raipur: 'Tarun Sahariya Live'. Get tickets directly on AllEvents.",
-        "verification_status": "UPDATED",
+        "verification_status": "CONFIRMED",
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-24T05:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-24T14:50:07Z"
     },
     {
         "id": "evt_indiandesignerhaatexhibition_sat26dec20",
@@ -316,8 +356,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
     },
     {
         "id": "evt_blahblahlastnight_thu31dec20",
@@ -336,8 +376,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
     },
     {
         "id": "evt_vibetheory_thu31dec20",
@@ -356,8 +396,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
     },
     {
         "id": "evt_steelpowercementminingnationalex_thu02dec20",
@@ -376,8 +416,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-24T05:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-24T14:50:07Z"
     },
     {
         "id": "evt_oshojainmeregharchaloindiatour_sun07feb20",
@@ -396,8 +436,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-24T05:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-24T14:50:07Z"
     },
     {
         "id": "evt_boriyakalaplotes_thu04mar20",
@@ -416,8 +456,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-24T05:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-24T14:50:07Z"
     },
     {
         "id": "evt_acereflectraipur_thu10jun20",
@@ -436,8 +476,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-24T05:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-24T14:50:07Z"
     },
     {
         "id": "evt_masoomsharmalive_upcomingev",
@@ -456,8 +496,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
     },
     {
         "id": "evt_mukulsharmaliveapoetrystorytelli_upcomingev",
@@ -476,28 +516,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
-    },
-    {
-        "id": "evt_screeningofarsenalvsmanchesterun_upcomingev",
-        "title": "Screening of Arsenal vs Manchester United at Underdoggs Raipur",
-        "date": "Upcoming Event",
-        "time": "Evening onwards",
-        "venue": "Raipur, Chhattisgarh",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-az.allevents.in/events1/banners/a8d06fe0-fa0c-11f1-b69d-b3e8e1430f26-rimg-w1200-h675-dc080808-gmir.jpg?v=1797506770",
-        "link": "https://allevents.in/raipur/screening-of-arsenal-vs-manchester-united-at-underdoggs-raipur/4100031313348010",
-        "category": "Sports",
-        "tag": "week",
-        "description": "Live event at Raipur, Chhattisgarh: 'Screening of Arsenal vs Manchester United at Underdoggs Raipur'. Tickets available on AllEvents.",
-        "verification_status": "NEW",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
-        "first_seen_at": "2026-12-21T05:04:39Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
     },
     {
         "id": "evt_11poolofferatunderdoggsraipur_upcomingev",
@@ -516,8 +536,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
     },
     {
         "id": "evt_fakeresignationparty_upcomingev",
@@ -536,8 +556,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
     },
     {
         "id": "evt_exkishaadi_upcomingev",
@@ -556,8 +576,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
     },
     {
         "id": "evt_saturdayglamwithyogeshrawat_upcomingev",
@@ -576,8 +596,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T22:32:52Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
     },
     {
         "id": "evt_manchesterunitedvstottenhamhotsp_upcomingev",
@@ -596,8 +616,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
     },
     {
         "id": "evt_raaserang_upcomingev",
@@ -616,8 +636,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
     },
     {
         "id": "evt_royalgarbaraipur_upcomingev",
@@ -636,8 +656,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T16:51:40Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
     },
     {
         "id": "evt_introductiontoamazons3understand_tue29dec20",
@@ -656,7 +676,7 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-19T11:48:04Z",
-        "last_verified_at": "2026-12-21T05:04:39Z",
-        "next_check_due": "2026-12-21T17:04:39Z"
+        "last_verified_at": "2026-12-21T14:50:07Z",
+        "next_check_due": "2026-12-22T02:50:07Z"
     }
 ]
