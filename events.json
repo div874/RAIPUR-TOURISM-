@@ -16,8 +16,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T17:20:20Z"
     },
     {
         "id": "evt_newyeareve_thu31dec20",
@@ -36,28 +36,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
-    },
-    {
-        "id": "evt_floatingnewyearsevepartyneonnigh_thu31dec20",
-        "title": "Floating New Year's Eve Party Neon Night 3.0",
-        "date": "Thu, 31 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Entartica Seaworld, Jhanjh Lake, Raipur Jhanjh Lake, Sector 24, Atal Nagar-Nava Raipur, Raipur",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvM2VlNzhhNTAtZmUyNi0xMWYxLWJhYWItOWJlMmRlYTQ2ZWMyLXJpbWctdzEyMDAtaDYwMC1kYzA4MDgzOC1nbWlyLmpwZz92PTE3OTc5NTc1NjQ.avif",
-        "link": "https://allevents.in/raipur/floating-new-years-eve-party-neon-night-30/3900031355864724",
-        "category": "Clubs",
-        "tag": "week",
-        "description": "Live event at Entartica Seaworld, Jhanjh Lake, Raipur Jhanjh Lake, Sector 24, Atal Nagar-Nava Raipur, Raipur: 'Floating New Year's Eve Party Neon Night 3.0'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
-        "first_seen_at": "2026-12-22T22:54:29Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T17:20:20Z"
     },
     {
         "id": "evt_kiss26goodbyenewyearseve2027_thu31dec20",
@@ -76,8 +56,28 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T17:20:20Z"
+    },
+    {
+        "id": "evt_floatingnewyearsevepartyneonnigh_thu31dec20",
+        "title": "Floating New Year's Eve Party Neon Night 3.0",
+        "date": "Thu, 31 Dec 2026",
+        "time": "Evening onwards",
+        "venue": "Entartica Seaworld, Jhanjh Lake, Raipur Jhanjh Lake, Sector 24, Atal Nagar-Nava Raipur, Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvM2VlNzhhNTAtZmUyNi0xMWYxLWJhYWItOWJlMmRlYTQ2ZWMyLXJpbWctdzEyMDAtaDYwMC1kYzA4MDgzOC1nbWlyLmpwZz92PTE3OTc5NTc1NjQ.avif",
+        "link": "https://allevents.in/raipur/floating-new-years-eve-party-neon-night-30/3900031355864724",
+        "category": "Clubs",
+        "tag": "week",
+        "description": "Live event at Entartica Seaworld, Jhanjh Lake, Raipur Jhanjh Lake, Sector 24, Atal Nagar-Nava Raipur, Raipur: 'Floating New Year's Eve Party Neon Night 3.0'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2026-12-22T22:54:29Z",
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T17:20:20Z"
     },
     {
         "id": "evt_5thraipurphotovideoprintimaginga_fri08jan20",
@@ -96,8 +96,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T17:20:20Z"
     },
     {
         "id": "evt_kiss26goodbye_thu31dec20",
@@ -116,8 +116,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T17:20:20Z"
     },
     {
         "id": "evt_ramnamiannualbigfair2027_sun17jan20",
@@ -136,8 +136,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-29T21:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-30T05:20:20Z"
     },
     {
         "id": "evt_resolution2027india_thu31dec20",
@@ -156,8 +156,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T17:20:20Z"
     },
     {
         "id": "evt_flowershow2027_fri08jan20",
@@ -176,8 +176,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-24T18:35:54Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T17:20:20Z"
     },
     {
         "id": "evt_grandnewyearcelebration_thu31dec20",
@@ -196,28 +196,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-25T18:36:59Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
-    },
-    {
-        "id": "evt_raipurglobalsolarexpocgeastindia_fri08jan20",
-        "title": "Raipur – Global Solar Expo CG, East India &amp; Chhattisgarh 2027",
-        "date": "Fri, 08 Jan 2027",
-        "time": "9:30 AM onwards",
-        "venue": "Hukam’s Lalit Mahal, Raipur New Raipur Interchange Serikheri, Raipur",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9lYTNlMzY0ZWQ0ZTc4Y2QxYzczMzI5ODMyZGNiZjViNWJlYjBlMDdlOTY1YjkyNzI3MDc1MGI1MzZiYTU1MTJiLXJpbWctdzEyMDAtaDYyOC1kY2Y4ZjhmOC1nbWlyP3Y9MTc5ODIwNDMxNA.avif",
-        "link": "https://allevents.in/raipur/raipur-global-solar-expo-cg-east-india-and-chhattisgarh-2027/200031200905007",
-        "category": "Culture",
-        "tag": "week",
-        "description": "Live event at Hukam’s Lalit Mahal, Raipur New Raipur Interchange Serikheri, Raipur: 'Raipur – Global Solar Expo CG, East India &amp; Chhattisgarh 2027'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
-        "first_seen_at": "2026-12-25T18:36:59Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T17:20:20Z"
     },
     {
         "id": "evt_aisekaisebyamittandon_fri15jan20",
@@ -236,8 +216,28 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-29T21:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-30T05:20:20Z"
+    },
+    {
+        "id": "evt_raipurglobalsolarexpocgeastindia_fri08jan20",
+        "title": "Raipur – Global Solar Expo CG, East India &amp; Chhattisgarh 2027",
+        "date": "Fri, 08 Jan 2027",
+        "time": "9:30 AM onwards",
+        "venue": "Hukam’s Lalit Mahal, Raipur New Raipur Interchange Serikheri, Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9lYTNlMzY0ZWQ0ZTc4Y2QxYzczMzI5ODMyZGNiZjViNWJlYjBlMDdlOTY1YjkyNzI3MDc1MGI1MzZiYTU1MTJiLXJpbWctdzEyMDAtaDYyOC1kY2Y4ZjhmOC1nbWlyP3Y9MTc5ODIwNDMxNA.avif",
+        "link": "https://allevents.in/raipur/raipur-global-solar-expo-cg-east-india-and-chhattisgarh-2027/200031200905007",
+        "category": "Culture",
+        "tag": "week",
+        "description": "Live event at Hukam’s Lalit Mahal, Raipur New Raipur Interchange Serikheri, Raipur: 'Raipur – Global Solar Expo CG, East India &amp; Chhattisgarh 2027'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2026-12-25T18:36:59Z",
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T17:20:20Z"
     },
     {
         "id": "evt_premierschoolsexhibitionraipur_sat23jan20",
@@ -256,48 +256,28 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-29T21:37:48Z"
-    },
-    {
-        "id": "evt_mukulsharmaliveapoetryampstoryte_sun27dec20",
-        "title": "Mukul Sharma Live - A Poetry &amp; Storytelling Show",
-        "date": "Sun, 27 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Venue To Be Announced",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8zNTQ0ZDhiMC1kZThmLTExZjEtYTdiZS0yOThiNWMwZWY1YjEtcmltZy13MTIwMC1oNjAwLWRjZjhlOGQ4LWdtaXIuanBnP3Y9MTc5NDQ4NDI5OQ.avif",
-        "link": "https://allevents.in/raipur/mukul-sharma-live-a-poetry-and-storytelling-show/3900030974549402",
-        "category": "Shows",
-        "tag": "week",
-        "description": "Live event at Venue To Be Announced: 'Mukul Sharma Live - A Poetry &amp; Storytelling Show'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "HIGH",
-        "check_interval_hours": 2,
-        "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-26T23:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-30T05:20:20Z"
     },
     {
         "id": "evt_tarunsahariyalive_sat09jan20",
         "title": "Tarun Sahariya Live",
         "date": "Sat, 09 Jan 2027",
         "time": "Evening onwards",
-        "venue": "Akhada By RCC, Raipur Capital (NOT TOWER, Hotel Babylon, 512, VIP chowk, Jivan Vihar, Raipur",
+        "venue": "Venue To Be Announced",
         "price": "Book on AllEvents",
         "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy81MzA1ZDY0MC1mYzBhLTExZjEtYmFhYi05YmUyZGVhNDZlYzItcmltZy13MTIwMC1oNjAwLWRjZjhkODA4LWdtaXIuanBnP3Y9MTc5NzcyNTY4Ng.avif",
-        "link": "https://allevents.in/raipur/tarun-sahariya-live/3900031279713916",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9lNTZmZWEyMC1mMGMwLTExZjEtOGY2OC0yNWIzNmVlNDY3MDQtcmltZy13MTIwMC1oNjAwLWRjZjhkODA4LWdtaXIuanBnP3Y9MTc5NjQ4NDY5Nw.avif",
+        "link": "https://allevents.in/raipur/tarun-sahariya-live/3900031220050037",
         "category": "Shows",
         "tag": "week",
-        "description": "Live event at Akhada By RCC, Raipur Capital (NOT TOWER, Hotel Babylon, 512, VIP chowk, Jivan Vihar, Raipur: 'Tarun Sahariya Live'. Get tickets directly on AllEvents.",
+        "description": "Live event at Venue To Be Announced: 'Tarun Sahariya Live'. Get tickets directly on AllEvents.",
         "verification_status": "UPDATED",
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T17:20:20Z"
     },
     {
         "id": "evt_foundersmixerraipur_sat16jan20",
@@ -316,28 +296,48 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-26T09:39:35Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-29T21:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-30T05:20:20Z"
     },
     {
-        "id": "evt_totebagfabricpaintingworkshop_sun27dec20",
-        "title": "🎨 Tote Bag Fabric Painting Workshop",
+        "id": "evt_mukulsharmaliveapoetryampstoryte_sun27dec20",
+        "title": "Mukul Sharma Live - A Poetry &amp; Storytelling Show",
         "date": "Sun, 27 Dec 2026",
         "time": "Evening onwards",
-        "venue": "5th floor Usha Estate Commercial Complex, Near Mowa Overbridge, Mowa Raipur, Raipur",
+        "venue": "Venue To Be Announced",
         "price": "Book on AllEvents",
         "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy83YTVjMGEzOTA2YmEyNDk1NjA4YzE2ZGM5ZTBmNzAxZDMyZTQ2Njk1M2UwZjk1YWI0ZDJmZDI0YTgxYzA0YzdhLXJpbWctdzc1Ni1oMTM0NC1kY2Y4ZjhlOC1nbWlyP3Y9MTc5Nzk0MTIwNQ.avif",
-        "link": "https://allevents.in/raipur/tote-bag-fabric-painting-workshop/200031353171445",
-        "category": "Culture",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8zNTQ0ZDhiMC1kZThmLTExZjEtYTdiZS0yOThiNWMwZWY1YjEtcmltZy13MTIwMC1oNjAwLWRjZjhlOGQ4LWdtaXIuanBnP3Y9MTc5NDQ4NDI5OQ.avif",
+        "link": "https://allevents.in/raipur/mukul-sharma-live-a-poetry-and-storytelling-show/3900030974549402",
+        "category": "Shows",
         "tag": "week",
-        "description": "Live event at 5th floor Usha Estate Commercial Complex, Near Mowa Overbridge, Mowa Raipur, Raipur: '🎨 Tote Bag Fabric Painting Workshop'. Get tickets directly on AllEvents.",
+        "description": "Live event at Venue To Be Announced: 'Mukul Sharma Live - A Poetry &amp; Storytelling Show'. Get tickets directly on AllEvents.",
         "verification_status": "CONFIRMED",
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
-        "first_seen_at": "2026-12-22T22:54:29Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-26T23:37:48Z"
+        "first_seen_at": "2026-12-20T17:07:04Z",
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T07:20:20Z"
+    },
+    {
+        "id": "evt_vibetheory_thu31dec20",
+        "title": "Vibe Theory",
+        "date": "Thu, 31 Dec 2026",
+        "time": "Evening onwards",
+        "venue": "Vela By Svasti, Raipur VIP Rd, Jivan Vihar, Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjJmYzhhYzRlZDJjLmpwZw.avif",
+        "link": "https://allevents.in/raipur/vibe-theory-tickets/80002895698870",
+        "category": "Shows",
+        "tag": "week",
+        "description": "Live event at Vela By Svasti, Raipur VIP Rd, Jivan Vihar, Raipur: 'Vibe Theory'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2026-12-20T17:07:04Z",
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T17:20:20Z"
     },
     {
         "id": "evt_blahblahlastnight_thu31dec20",
@@ -356,28 +356,28 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T17:20:20Z"
     },
     {
-        "id": "evt_vibetheory_thu31dec20",
-        "title": "Vibe Theory",
-        "date": "Thu, 31 Dec 2026",
+        "id": "evt_totebagfabricpaintingworkshop_sun27dec20",
+        "title": "🎨 Tote Bag Fabric Painting Workshop",
+        "date": "Sun, 27 Dec 2026",
         "time": "Evening onwards",
-        "venue": "Vela By Svasti, Raipur VIP Rd, Jivan Vihar, Raipur",
+        "venue": "5th floor Usha Estate Commercial Complex, Near Mowa Overbridge, Mowa Raipur, Raipur",
         "price": "Book on AllEvents",
         "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjFhNzMzMGFkNjk1LmpwZw.avif",
-        "link": "https://allevents.in/raipur/vibe-theory-tickets/80002895698870",
-        "category": "Shows",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy83YTVjMGEzOTA2YmEyNDk1NjA4YzE2ZGM5ZTBmNzAxZDMyZTQ2Njk1M2UwZjk1YWI0ZDJmZDI0YTgxYzA0YzdhLXJpbWctdzc1Ni1oMTM0NC1kY2Y4ZjhlOC1nbWlyP3Y9MTc5Nzk0MTIwNQ.avif",
+        "link": "https://allevents.in/raipur/tote-bag-fabric-painting-workshop/200031353171445",
+        "category": "Culture",
         "tag": "week",
-        "description": "Live event at Vela By Svasti, Raipur VIP Rd, Jivan Vihar, Raipur: 'Vibe Theory'. Get tickets directly on AllEvents.",
+        "description": "Live event at 5th floor Usha Estate Commercial Complex, Near Mowa Overbridge, Mowa Raipur, Raipur: '🎨 Tote Bag Fabric Painting Workshop'. Get tickets directly on AllEvents.",
         "verification_status": "CONFIRMED",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
-        "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
+        "freshness_tier": "HIGH",
+        "check_interval_hours": 2,
+        "first_seen_at": "2026-12-22T22:54:29Z",
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T07:20:20Z"
     },
     {
         "id": "evt_steelpowercementminingnationalex_thu02dec20",
@@ -396,8 +396,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-29T21:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-30T05:20:20Z"
     },
     {
         "id": "evt_oshojainmeregharchaloindiatour_sun07feb20",
@@ -416,8 +416,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-29T21:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-30T05:20:20Z"
     },
     {
         "id": "evt_abhishekbhutwanilive_sat06mar20",
@@ -432,12 +432,12 @@
         "category": "Shows",
         "tag": "week",
         "description": "Live event at Akhada By RCC, Raipur Capital (NOT TOWER, Hotel Babylon, 512, VIP chowk, Jivan Vihar, Raipur: 'Abhishek Bhutwani Live'. Get tickets directly on AllEvents.",
-        "verification_status": "NEW",
+        "verification_status": "CONFIRMED",
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-26T21:37:48Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-29T21:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-30T05:20:20Z"
     },
     {
         "id": "evt_boriyakalaplotes_thu04mar20",
@@ -456,8 +456,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-29T21:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-30T05:20:20Z"
     },
     {
         "id": "evt_acereflectraipur_thu10jun20",
@@ -476,8 +476,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-29T21:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-30T05:20:20Z"
     },
     {
         "id": "evt_mukulsharmaliveapoetrystorytelli_upcomingev",
@@ -496,8 +496,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T17:20:20Z"
     },
     {
         "id": "evt_christmascarnival_upcomingev",
@@ -512,12 +512,12 @@
         "category": "Shows",
         "tag": "week",
         "description": "Live event at Raipur, Chhattisgarh: 'Christmas carnival'. Tickets available on AllEvents.",
-        "verification_status": "NEW",
+        "verification_status": "CONFIRMED",
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-26T21:37:48Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T17:20:20Z"
     },
     {
         "id": "evt_11poolofferatunderdoggsraipur_upcomingev",
@@ -536,8 +536,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T17:20:20Z"
     },
     {
         "id": "evt_fakeresignationparty_upcomingev",
@@ -556,8 +556,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T17:20:20Z"
     },
     {
         "id": "evt_exkishaadi_upcomingev",
@@ -576,8 +576,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T17:20:20Z"
     },
     {
         "id": "evt_saturdayglamwithyogeshrawat_upcomingev",
@@ -596,8 +596,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T22:32:52Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T17:20:20Z"
     },
     {
         "id": "evt_manchesterunitedvstottenhamhotsp_upcomingev",
@@ -616,8 +616,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T17:20:20Z"
     },
     {
         "id": "evt_raaserang_upcomingev",
@@ -636,8 +636,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T17:20:20Z"
     },
     {
         "id": "evt_royalgarbaraipur_upcomingev",
@@ -656,8 +656,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T16:51:40Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T17:20:20Z"
     },
     {
         "id": "evt_introductiontoamazons3understand_tue29dec20",
@@ -673,10 +673,10 @@
         "tag": "week",
         "description": "Community event at Mujgahan, Mujgahan Mujgahan, CG: 'Introduction to Amazon S3 – Understanding Cloud Storage with AWS 🚀'. Join on Meetup.",
         "verification_status": "CONFIRMED",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
+        "freshness_tier": "HIGH",
+        "check_interval_hours": 2,
         "first_seen_at": "2026-12-19T11:48:04Z",
-        "last_verified_at": "2026-12-26T21:37:48Z",
-        "next_check_due": "2026-12-27T09:37:48Z"
+        "last_verified_at": "2026-12-27T05:20:20Z",
+        "next_check_due": "2026-12-27T07:20:20Z"
     }
 ]
