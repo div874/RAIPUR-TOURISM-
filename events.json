@@ -1,5 +1,25 @@
 [
     {
+        "id": "evt_eclipse27_thu31dec20",
+        "title": "Eclipse 27",
+        "date": "Thu, 31 Dec 2026",
+        "time": "Evening onwards",
+        "venue": "Courtyard by Marriott, Raipur NH-6, Labhandi, Opposite Indira Gandhi Agriculture University, Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy80OWMzMmQxMC1mYTBlLTExZjEtYjY5ZC1iM2U4ZTE0MzBmMjYtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NzUwNzQ2OQ.avif",
+        "link": "https://allevents.in/raipur/eclipse-27/3900031313456450",
+        "category": "Shows",
+        "tag": "week",
+        "description": "Live event at Courtyard by Marriott, Raipur NH-6, Labhandi, Opposite Indira Gandhi Agriculture University, Raipur: 'Eclipse 27'. Get tickets directly on AllEvents.",
+        "verification_status": "UPDATED",
+        "freshness_tier": "HIGH",
+        "check_interval_hours": 2,
+        "first_seen_at": "2026-12-20T17:07:04Z",
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T07:55:01Z"
+    },
+    {
         "id": "evt_newyeareve_thu31dec20",
         "title": "NEW YEAR EVE",
         "date": "Thu, 31 Dec 2026",
@@ -7,7 +27,7 @@
         "venue": "Muhurat Resort, Raipur Ring Road No -3, Chowk, near Rosebey Green Society, opp. Brothers Dhaba, Pirda-2, Raipur 493111",
         "price": "Book on AllEvents",
         "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9mZmE0ZjkwMC1mZGFjLTExZjEtYmFhYi05YmUyZGVhNDZlYzItcmltZy13MTIwMC1oNjAwLWRjMDgyODA4LWdtaXIuanBnP3Y9MTc5NzkwNTQ4OQ.avif",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9hM2FmNmQ2MC0wNGM4LTExZjItODM1ZS1hZjRiODg0NTIxY2ItcmltZy13MTIwMC1oNjAwLWRjMDgyODA4LWdtaXIuanBnP3Y9MTc5ODY4NzAxOA.avif",
         "link": "https://allevents.in/raipur/new-year-eve/3900031293141946",
         "category": "Shows",
         "tag": "week",
@@ -16,8 +36,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2026-12-30T23:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T07:55:01Z"
     },
     {
         "id": "evt_floatingnewyearsevepartyneonnigh_thu31dec20",
@@ -36,8 +56,28 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-22T22:54:29Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2026-12-30T23:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T07:55:01Z"
+    },
+    {
+        "id": "evt_rocktheclockbyotr_thu31dec20",
+        "title": "rock the clock : by OTR",
+        "date": "Thu, 31 Dec 2026",
+        "time": "Evening onwards",
+        "venue": "On The Rocks, Raipur VIP Road, Opposite Niranjan Dharam Shala, Vishal Nagar, Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9lZDlhY2I5MC0wNGEwLTExZjItODM1ZS1hZjRiODg0NTIxY2ItcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5ODY2OTk2Mg.avif",
+        "link": "https://allevents.in/raipur/rock-the-clock-by-otr/3900031409702443",
+        "category": "Shows",
+        "tag": "week",
+        "description": "Live event at On The Rocks, Raipur VIP Road, Opposite Niranjan Dharam Shala, Vishal Nagar, Raipur: 'rock the clock : by OTR'. Get tickets directly on AllEvents.",
+        "verification_status": "NEW",
+        "freshness_tier": "HIGH",
+        "check_interval_hours": 2,
+        "first_seen_at": "2026-12-31T05:55:01Z",
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T07:55:01Z"
     },
     {
         "id": "evt_kiss26goodbyenewyearseve2027_thu31dec20",
@@ -56,28 +96,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2026-12-30T23:10:20Z"
-    },
-    {
-        "id": "evt_eclipse27_thu31dec20",
-        "title": "Eclipse 27",
-        "date": "Thu, 31 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Raipur Kitchen- Courtyard By Marriott, Raipur Courtyard By Marriott, NH 6, Labhandi, Near Indira Gandhi Agriculture University, Shankar Nagar, Raipur",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvYzUyOTE5MjAtMDQyNi0xMWYyLTkxMjItYTM3NDQzNmQ3YzRkLXJpbWctdzEyMDAtaDY3NS1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTg2MTc0OTY.avif",
-        "link": "https://allevents.in/raipur/eclipse-27/4100031404293717",
-        "category": "Shows",
-        "tag": "week",
-        "description": "Live event at Raipur Kitchen- Courtyard By Marriott, Raipur Courtyard By Marriott, NH 6, Labhandi, Near Indira Gandhi Agriculture University, Shankar Nagar, Raipur: 'Eclipse 27'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "HIGH",
-        "check_interval_hours": 2,
-        "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2026-12-30T23:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T07:55:01Z"
     },
     {
         "id": "evt_5thraipurphotovideoprintimaginga_fri08jan20",
@@ -96,8 +116,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2026-12-31T09:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T17:55:01Z"
     },
     {
         "id": "evt_thegrandblast_thu31dec20",
@@ -116,8 +136,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-29T17:03:31Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2026-12-30T23:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T07:55:01Z"
     },
     {
         "id": "evt_kiss26goodbye_thu31dec20",
@@ -136,8 +156,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2026-12-30T23:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T07:55:01Z"
     },
     {
         "id": "evt_ramnamiannualbigfair2027_sun17jan20",
@@ -156,8 +176,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2027-01-02T21:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2027-01-03T05:55:01Z"
     },
     {
         "id": "evt_resolution2027india_thu31dec20",
@@ -176,48 +196,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2026-12-30T23:10:20Z"
-    },
-    {
-        "id": "evt_grandnewyearcelebration_thu31dec20",
-        "title": "Grand New Year Celebration",
-        "date": "Thu, 31 Dec 2026",
-        "time": "Evening onwards",
-        "venue": "Abhinav City, Daldal Seoni, Mowa, Raipur.",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8zNTNiYzMwMWNlZmU4ZjI4ODIzOGU5MDE1MWRiZDk5MzBjNjA5YmYxMTMyMWQ0NjJhMzhiMzAzYjAyY2NlMWEwLXJpbWctdzEwNjQtaDE0NzgtZGMwODA4MDgtZ21pcj92PTE3OTgyMDQzMzY.avif",
-        "link": "https://allevents.in/raipur/grand-new-year-celebration/200031315081247",
-        "category": "Shows",
-        "tag": "week",
-        "description": "Live event at Abhinav City, Daldal Seoni, Mowa, Raipur.: 'Grand New Year Celebration'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "HIGH",
-        "check_interval_hours": 2,
-        "first_seen_at": "2026-12-25T18:36:59Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2026-12-30T23:10:20Z"
-    },
-    {
-        "id": "evt_flowershow2027_fri08jan20",
-        "title": "Flower Show 2027",
-        "date": "Fri, 08 Jan 2027",
-        "time": "Evening onwards",
-        "venue": "Gandhi Udyan, Raipur Gaurav Path, Beside C M House, Raipur",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9iYTI3OWU3YWFmOTRlYTY0NGJmYWFkMjAwZGM3NGQyODg4NDNiMjkzZjY1Y2NmMjMwMjViZjg3ZmUyZjIxMDFhLXJpbWctdzEwODAtaDEzNTAtZGNmOGY4ZjgtZ21pcj92PTE3OTgxMDU3ODg.avif",
-        "link": "https://allevents.in/raipur/flower-show-2027/200031367113848",
-        "category": "Shows",
-        "tag": "week",
-        "description": "Live event at Gandhi Udyan, Raipur Gaurav Path, Beside C M House, Raipur: 'Flower Show 2027'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
-        "first_seen_at": "2026-12-24T18:35:54Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2026-12-31T09:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T07:55:01Z"
     },
     {
         "id": "evt_aisekaisebyamittandon_fri15jan20",
@@ -236,8 +216,48 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2027-01-02T21:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2027-01-03T05:55:01Z"
+    },
+    {
+        "id": "evt_grandnewyearcelebration_thu31dec20",
+        "title": "Grand New Year Celebration",
+        "date": "Thu, 31 Dec 2026",
+        "time": "Evening onwards",
+        "venue": "Abhinav City, Daldal Seoni, Mowa, Raipur.",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8zNTNiYzMwMWNlZmU4ZjI4ODIzOGU5MDE1MWRiZDk5MzBjNjA5YmYxMTMyMWQ0NjJhMzhiMzAzYjAyY2NlMWEwLXJpbWctdzEwNjQtaDE0NzgtZGMwODA4MDgtZ21pcj92PTE3OTgyMDQzMzY.avif",
+        "link": "https://allevents.in/raipur/grand-new-year-celebration/200031315081247",
+        "category": "Shows",
+        "tag": "week",
+        "description": "Live event at Abhinav City, Daldal Seoni, Mowa, Raipur.: 'Grand New Year Celebration'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "HIGH",
+        "check_interval_hours": 2,
+        "first_seen_at": "2026-12-25T18:36:59Z",
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T07:55:01Z"
+    },
+    {
+        "id": "evt_flowershow2027_fri08jan20",
+        "title": "Flower Show 2027",
+        "date": "Fri, 08 Jan 2027",
+        "time": "Evening onwards",
+        "venue": "Gandhi Udyan, Raipur Gaurav Path, Beside C M House, Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9iYTI3OWU3YWFmOTRlYTY0NGJmYWFkMjAwZGM3NGQyODg4NDNiMjkzZjY1Y2NmMjMwMjViZjg3ZmUyZjIxMDFhLXJpbWctdzEwODAtaDEzNTAtZGNmOGY4ZjgtZ21pcj92PTE3OTgxMDU3ODg.avif",
+        "link": "https://allevents.in/raipur/flower-show-2027/200031367113848",
+        "category": "Shows",
+        "tag": "week",
+        "description": "Live event at Gandhi Udyan, Raipur Gaurav Path, Beside C M House, Raipur: 'Flower Show 2027'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2026-12-24T18:35:54Z",
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T17:55:01Z"
     },
     {
         "id": "evt_manharsethliveinraipur_sat23jan20",
@@ -252,12 +272,12 @@
         "category": "Shows",
         "tag": "week",
         "description": "Live event at Pt. Jawahar Lal Nehru Memorial Medical College, Raipur Jail Road, Opp. central Jail, Moudhapara, Raipur: 'MANHAR SETH LIVE IN RAIPUR'. Get tickets directly on AllEvents.",
-        "verification_status": "NEW",
+        "verification_status": "CONFIRMED",
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-30T21:10:20Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2027-01-02T21:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2027-01-03T05:55:01Z"
     },
     {
         "id": "evt_raipurglobalsolarexpocgeastindia_fri08jan20",
@@ -276,8 +296,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-25T18:36:59Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2026-12-31T09:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T17:55:01Z"
     },
     {
         "id": "evt_premierschoolsexhibitionraipur_sat23jan20",
@@ -296,8 +316,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2027-01-02T21:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2027-01-03T05:55:01Z"
     },
     {
         "id": "evt_tarunsahariyalive_sat09jan20",
@@ -316,8 +336,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2026-12-31T09:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T17:55:01Z"
     },
     {
         "id": "evt_foundersmixerraipur_sat16jan20",
@@ -336,8 +356,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-26T09:39:35Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2027-01-02T21:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2027-01-03T05:55:01Z"
     },
     {
         "id": "evt_vibetheory_thu31dec20",
@@ -356,8 +376,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2026-12-30T23:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T07:55:01Z"
     },
     {
         "id": "evt_blahblahlastnight_thu31dec20",
@@ -376,8 +396,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2026-12-30T23:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T07:55:01Z"
     },
     {
         "id": "evt_steelpowercementminingnationalex_thu02dec20",
@@ -396,8 +416,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2027-01-02T21:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2027-01-03T05:55:01Z"
     },
     {
         "id": "evt_oshojainmeregharchaloindiatour_sun07feb20",
@@ -416,8 +436,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2027-01-02T21:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2027-01-03T05:55:01Z"
     },
     {
         "id": "evt_halkihalkifatibyvikaskushsharma_sat03apr20",
@@ -432,12 +452,12 @@
         "category": "Shows",
         "tag": "week",
         "description": "Live event at Venue To Be Announced: 'Halki Halki Fati? By Vikas Kush Sharma'. Get tickets directly on AllEvents.",
-        "verification_status": "NEW",
+        "verification_status": "CONFIRMED",
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-30T21:10:20Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2027-01-02T21:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2027-01-03T05:55:01Z"
     },
     {
         "id": "evt_abhishekbhutwanilive_sat06mar20",
@@ -456,8 +476,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-26T21:37:48Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2027-01-02T21:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2027-01-03T05:55:01Z"
     },
     {
         "id": "evt_boriyakalaplotes_thu04mar20",
@@ -476,8 +496,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2027-01-02T21:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2027-01-03T05:55:01Z"
     },
     {
         "id": "evt_acereflectraipur_thu10jun20",
@@ -496,8 +516,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2027-01-02T21:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2027-01-03T05:55:01Z"
     },
     {
         "id": "evt_soloco30ftmadhursharma_upcomingev",
@@ -512,12 +532,12 @@
         "category": "Shows",
         "tag": "week",
         "description": "Live event at Raipur, Chhattisgarh: 'Soloco 3.0 Ft. Madhur Sharma'. Tickets available on AllEvents.",
-        "verification_status": "NEW",
+        "verification_status": "CONFIRMED",
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-30T21:10:20Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2026-12-31T09:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T17:55:01Z"
     },
     {
         "id": "evt_11poolofferatunderdoggsraipur_upcomingev",
@@ -536,8 +556,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2026-12-31T09:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T17:55:01Z"
     },
     {
         "id": "evt_fakeresignationparty_upcomingev",
@@ -556,8 +576,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2026-12-31T09:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T17:55:01Z"
     },
     {
         "id": "evt_exkishaadi_upcomingev",
@@ -576,8 +596,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2026-12-31T09:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T17:55:01Z"
     },
     {
         "id": "evt_saturdayglamwithyogeshrawat_upcomingev",
@@ -596,8 +616,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T22:32:52Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2026-12-31T09:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T17:55:01Z"
     },
     {
         "id": "evt_manchesterunitedvstottenhamhotsp_upcomingev",
@@ -616,8 +636,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2026-12-31T09:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T17:55:01Z"
     },
     {
         "id": "evt_raaserang_upcomingev",
@@ -636,8 +656,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2026-12-31T09:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T17:55:01Z"
     },
     {
         "id": "evt_royalgarbaraipur_upcomingev",
@@ -656,7 +676,7 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T16:51:40Z",
-        "last_verified_at": "2026-12-30T21:10:20Z",
-        "next_check_due": "2026-12-31T09:10:20Z"
+        "last_verified_at": "2026-12-31T05:55:01Z",
+        "next_check_due": "2026-12-31T17:55:01Z"
     }
 ]
