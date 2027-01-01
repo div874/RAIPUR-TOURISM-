@@ -16,8 +16,28 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-02T05:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-02T11:26:44Z"
+    },
+    {
+        "id": "evt_grandbandhaniexhibition_mon11jan20",
+        "title": "Grand Bandhani Exhibition",
+        "date": "Mon, 11 Jan 2027",
+        "time": "Evening onwards",
+        "venue": "Hotel Babylon International, Raipur vip road, Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9mZDcyNmEyNmQ4MDJmYTA1OGZkZDA4YWZiMzhkYmZiZWEwYzM1MGU3NDNlYzYwZjc1MTkxMjQ4YjgzODczMjM2LXJpbWctdzk2MC1oNTQwLWRjZjhmOGY4LWdtaXI_dj0xNzk4ODIyMTQx.avif",
+        "link": "https://allevents.in/raipur/grand-bandhani-exhibition/200031419265201",
+        "category": "Culture",
+        "tag": "week",
+        "description": "Live event at Hotel Babylon International, Raipur vip road, Raipur: 'Grand Bandhani Exhibition'. Get tickets directly on AllEvents.",
+        "verification_status": "UPDATED",
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2027-01-01T17:14:36Z",
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-02T11:26:44Z"
     },
     {
         "id": "evt_ramnamiannualbigfair2027_sun17jan20",
@@ -36,8 +56,28 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-04T17:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-04T23:26:44Z"
+    },
+    {
+        "id": "evt_floatinggazeboromanticcelebratio_thu14jan20",
+        "title": "Floating Gazebo Romantic Celebration Experience",
+        "date": "Thu, 14 Jan 2027",
+        "time": "Evening onwards",
+        "venue": "Entartica Seaworld, Jhanjh Lake, Raipur Jhanjh Lake, Sector 24, Atal Nagar-Nava Raipur, Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy85OGZjMDZhMC0wNWMwLTExZjItYjllOS0xOWVjNWM0NGQ5MjItcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5ODc5MzUxNg.avif",
+        "link": "https://allevents.in/raipur/floating-gazebo-romantic-celebration-experience/3900031417822956",
+        "category": "Shows",
+        "tag": "week",
+        "description": "Live event at Entartica Seaworld, Jhanjh Lake, Raipur Jhanjh Lake, Sector 24, Atal Nagar-Nava Raipur, Raipur: 'Floating Gazebo Romantic Celebration Experience'. Get tickets directly on AllEvents.",
+        "verification_status": "NEW",
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2027-01-01T23:26:44Z",
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-02T11:26:44Z"
     },
     {
         "id": "evt_bollydripsaturdayftdjmosh_sat02jan20",
@@ -56,8 +96,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-31T21:16:58Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-01T19:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-02T01:26:44Z"
     },
     {
         "id": "evt_aisekaisebyamittandon_fri15jan20",
@@ -76,8 +116,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-02T05:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-02T11:26:44Z"
     },
     {
         "id": "evt_flowershow2027_fri08jan20",
@@ -96,8 +136,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-24T18:35:54Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-02T05:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-02T11:26:44Z"
     },
     {
         "id": "evt_manharsethliveinraipur_sat23jan20",
@@ -116,8 +156,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-30T21:10:20Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-04T17:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-04T23:26:44Z"
     },
     {
         "id": "evt_raipurglobalsolarexpocgeastindia_fri08jan20",
@@ -127,7 +167,7 @@
         "venue": "Hukam’s Lalit Mahal, Raipur New Raipur Interchange Serikheri, Raipur",
         "price": "Book on AllEvents",
         "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9lYTNlMzY0ZWQ0ZTc4Y2QxYzczMzI5ODMyZGNiZjViNWJlYjBlMDdlOTY1YjkyNzI3MDc1MGI1MzZiYTU1MTJiLXJpbWctdzEyMDAtaDYyOC1kY2Y4ZjhmOC1nbWlyP3Y9MTc5ODIwNDMxNA.avif",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9lYTNlMzY0ZWQ0ZTc4Y2QxYzczMzI5ODMyZGNiZjViNWJlYjBlMDdlOTY1YjkyNzI3MDc1MGI1MzZiYTU1MTJiLXJpbWctdzEyMDAtaDYyOC1kY2Y4ZjhmOC1nbWlyP3Y9MTc5ODgyMjE3Nw.avif",
         "link": "https://allevents.in/raipur/raipur-global-solar-expo-cg-east-india-and-chhattisgarh-2027/200031200905007",
         "category": "Culture",
         "tag": "week",
@@ -136,8 +176,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-25T18:36:59Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-02T05:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-02T11:26:44Z"
     },
     {
         "id": "evt_premierschoolsexhibitionraipur_sat23jan20",
@@ -156,8 +196,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-04T17:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-04T23:26:44Z"
     },
     {
         "id": "evt_luxurypontoonboatpartyride_mon04jan20",
@@ -172,12 +212,12 @@
         "category": "Clubs",
         "tag": "week",
         "description": "Live event at Entartica Seaworld, Jhanjh Lake, Raipur Jhanjh Lake, Sector 24, Atal Nagar-Nava Raipur, Raipur: 'Luxury Pontoon Boat Party Ride'. Get tickets directly on AllEvents.",
-        "verification_status": "NEW",
+        "verification_status": "CONFIRMED",
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2027-01-01T17:14:36Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-02T05:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-02T11:26:44Z"
     },
     {
         "id": "evt_tarunsahariyalive_sat09jan20",
@@ -196,8 +236,28 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-02T05:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-02T11:26:44Z"
+    },
+    {
+        "id": "evt_youthfestival2027_fri22jan20",
+        "title": "Youth Festival 2027",
+        "date": "Fri, 22 Jan 2027",
+        "time": "Evening onwards",
+        "venue": "Ram Mangalam Lawn, Opp. Colors Mall, Raipur, Raipur Ram Mangalam Lawn, New Dhamtari Road, Pachpadi Naka",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy8xNjJiMjNhYzg2MjViNjk0ZTJjNDcyNWFlMzE2Nzg5N2UyOGJiMzMxZWRkNWI2MGY2NTY1Mzg4ZDZhMWM4NGI1LXJpbWctdzcyMC1oOTYwLWRjMDgxODI4LWdtaXI_dj0xNzk4ODIyMTc2.avif",
+        "link": "https://allevents.in/raipur/youth-festival-2027/200031419270437",
+        "category": "Culture",
+        "tag": "week",
+        "description": "Live event at Ram Mangalam Lawn, Opp. Colors Mall, Raipur, Raipur Ram Mangalam Lawn, New Dhamtari Road, Pachpadi Naka: 'Youth Festival 2027'. Get tickets directly on AllEvents.",
+        "verification_status": "NEW",
+        "freshness_tier": "SPARSE",
+        "check_interval_hours": 72,
+        "first_seen_at": "2027-01-01T23:26:44Z",
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-04T23:26:44Z"
     },
     {
         "id": "evt_foundersmixerraipur_sat16jan20",
@@ -216,8 +276,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-26T09:39:35Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-04T17:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-04T23:26:44Z"
     },
     {
         "id": "evt_farzimushaira_sun03jan20",
@@ -227,7 +287,7 @@
         "venue": "Akhada By RCC, Raipur Capital (NOT TOWER, Hotel Babylon, 512, VIP chowk, Jivan Vihar, Raipur",
         "price": "Book on AllEvents",
         "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy80ZDU5YmRkMC0wNTMxLTExZjItYjllOS0xOWVjNWM0NGQ5MjItcmltZy13MTIwMC1oNjAwLWRjMjgwODA4LWdtaXIuanBnP3Y9MTc5ODczMTk3MQ.avif",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvNjA1MTZmMDAtMDVkMS0xMWYyLWI5ZTktMTllYzVjNDRkOTIyLXJpbWctdzEyMDAtaDYwMC1kYzI4MDgwOC1nbWlyLmpwZz92PTE3OTg4MDA3MjI.avif",
         "link": "https://allevents.in/raipur/farzi-mushaira/3900031414235711",
         "category": "Shows",
         "tag": "week",
@@ -236,8 +296,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-31T21:16:58Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-01T19:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-02T01:26:44Z"
     },
     {
         "id": "evt_steelpowercementminingnationalex_thu02dec20",
@@ -256,8 +316,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-04T17:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-04T23:26:44Z"
     },
     {
         "id": "evt_oshojainmeregharchaloindiatour_sun07feb20",
@@ -276,8 +336,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-04T17:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-04T23:26:44Z"
     },
     {
         "id": "evt_halkihalkifatibyvikaskushsharma_sat03apr20",
@@ -296,8 +356,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-30T21:10:20Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-04T17:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-04T23:26:44Z"
     },
     {
         "id": "evt_abhishekbhutwanilive_sat06mar20",
@@ -316,8 +376,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-26T21:37:48Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-04T17:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-04T23:26:44Z"
     },
     {
         "id": "evt_boriyakalaplotes_thu04mar20",
@@ -336,8 +396,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-04T17:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-04T23:26:44Z"
     },
     {
         "id": "evt_acereflectraipur_thu10jun20",
@@ -356,8 +416,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-04T17:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-04T23:26:44Z"
     },
     {
         "id": "evt_soloco30ftmadhursharma_upcomingev",
@@ -376,48 +436,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-30T21:10:20Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-02T05:14:36Z"
-    },
-    {
-        "id": "evt_youthfestival2027_upcomingev",
-        "title": "Youth Festival 2027",
-        "date": "Upcoming Event",
-        "time": "Evening onwards",
-        "venue": "Raipur, Chhattisgarh",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-az.allevents.in/events2/banners/162b23ac8625b694e2c4725ae3167897e28bb331edd5b60f6565388d6a1c84b5-rimg-w720-h960-dc081828-gmir?v=1798822176",
-        "link": "https://allevents.in/raipur/youth-festival-2027/200031419270437",
-        "category": "Culture",
-        "tag": "week",
-        "description": "Live event at Raipur, Chhattisgarh: 'Youth Festival 2027'. Tickets available on AllEvents.",
-        "verification_status": "NEW",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
-        "first_seen_at": "2027-01-01T17:14:36Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-02T05:14:36Z"
-    },
-    {
-        "id": "evt_grandbandhaniexhibition_mon11jan20",
-        "title": "Grand Bandhani Exhibition",
-        "date": "Mon, 11 Jan 2027",
-        "time": "9:00 AM onwards",
-        "venue": "Hotel Babylon International, Raipur vip road, Raipur",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-az.allevents.in/events6/banners/fd726a26d802fa058fdd08afb38dbfbea0c350e743ec60f75191248b83873236-rimg-w960-h540-dcf8f8f8-gmir?v=1798822141",
-        "link": "https://allevents.in/raipur/grand-bandhani-exhibition/200031419265201",
-        "category": "Culture",
-        "tag": "week",
-        "description": "Live event at Hotel Babylon International, Raipur vip road, Raipur: 'Grand Bandhani Exhibition'. Tickets available on AllEvents.",
-        "verification_status": "NEW",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
-        "first_seen_at": "2027-01-01T17:14:36Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-02T05:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-02T11:26:44Z"
     },
     {
         "id": "evt_11poolofferatunderdoggsraipur_upcomingev",
@@ -436,8 +456,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-02T05:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-02T11:26:44Z"
     },
     {
         "id": "evt_fakeresignationparty_upcomingev",
@@ -456,8 +476,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-02T05:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-02T11:26:44Z"
     },
     {
         "id": "evt_exkishaadi_upcomingev",
@@ -476,8 +496,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-02T05:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-02T11:26:44Z"
     },
     {
         "id": "evt_saturdayglamwithyogeshrawat_upcomingev",
@@ -496,8 +516,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T22:32:52Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-02T05:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-02T11:26:44Z"
     },
     {
         "id": "evt_manchesterunitedvstottenhamhotsp_upcomingev",
@@ -516,8 +536,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-02T05:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-02T11:26:44Z"
     },
     {
         "id": "evt_raaserang_upcomingev",
@@ -536,8 +556,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-02T05:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-02T11:26:44Z"
     },
     {
         "id": "evt_royalgarbaraipur_upcomingev",
@@ -556,8 +576,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T16:51:40Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-02T05:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-02T11:26:44Z"
     },
     {
         "id": "evt_awsiamsecureaccessmanagementinth_sat09jan20",
@@ -572,11 +592,11 @@
         "category": "Shows",
         "tag": "week",
         "description": "Community event at Mujgahan, Mujgahan Mujgahan, CG: 'AWS IAM: Secure Access Management in the Cloud – Users, Roles & Permissions 🔐🚀'. Join on Meetup.",
-        "verification_status": "NEW",
+        "verification_status": "CONFIRMED",
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2027-01-01T17:14:36Z",
-        "last_verified_at": "2027-01-01T17:14:36Z",
-        "next_check_due": "2027-01-02T05:14:36Z"
+        "last_verified_at": "2027-01-01T23:26:44Z",
+        "next_check_due": "2027-01-02T11:26:44Z"
     }
 ]
