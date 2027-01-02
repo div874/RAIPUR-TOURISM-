@@ -16,8 +16,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-02T17:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-03T01:25:27Z"
     },
     {
         "id": "evt_grandbandhaniexhibition_mon11jan20",
@@ -36,8 +36,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2027-01-01T17:14:36Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-02T17:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-03T01:25:27Z"
     },
     {
         "id": "evt_ramnamiannualbigfair2027_sun17jan20",
@@ -56,8 +56,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-05T05:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-05T13:25:27Z"
     },
     {
         "id": "evt_floatinggazeboromanticcelebratio_thu14jan20",
@@ -76,8 +76,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2027-01-01T23:26:44Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-02T17:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-03T01:25:27Z"
     },
     {
         "id": "evt_bollydripsaturdayftdjmosh_sat02jan20",
@@ -96,8 +96,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-31T21:16:58Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-02T07:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-02T15:25:27Z"
     },
     {
         "id": "evt_aisekaisebyamittandon_fri15jan20",
@@ -116,8 +116,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-02T17:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-03T01:25:27Z"
     },
     {
         "id": "evt_flowershow2027_fri08jan20",
@@ -136,8 +136,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-24T18:35:54Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-02T17:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-03T01:25:27Z"
     },
     {
         "id": "evt_manharsethliveinraipur_sat23jan20",
@@ -156,28 +156,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-30T21:10:20Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-05T05:45:19Z"
-    },
-    {
-        "id": "evt_raipurglobalsolarexpocgeastindia_fri08jan20",
-        "title": "Raipur – Global Solar Expo CG, East India &amp; Chhattisgarh 2027",
-        "date": "Fri, 08 Jan 2027",
-        "time": "9:30 AM onwards",
-        "venue": "Hukam’s Lalit Mahal, Raipur New Raipur Interchange Serikheri, Raipur",
-        "price": "Book on AllEvents",
-        "source": "AllEvents",
-        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9lYTNlMzY0ZWQ0ZTc4Y2QxYzczMzI5ODMyZGNiZjViNWJlYjBlMDdlOTY1YjkyNzI3MDc1MGI1MzZiYTU1MTJiLXJpbWctdzEyMDAtaDYyOC1kY2Y4ZjhmOC1nbWlyP3Y9MTc5ODgyMjE3Nw.avif",
-        "link": "https://allevents.in/raipur/raipur-global-solar-expo-cg-east-india-and-chhattisgarh-2027/200031200905007",
-        "category": "Culture",
-        "tag": "week",
-        "description": "Live event at Hukam’s Lalit Mahal, Raipur New Raipur Interchange Serikheri, Raipur: 'Raipur – Global Solar Expo CG, East India &amp; Chhattisgarh 2027'. Get tickets directly on AllEvents.",
-        "verification_status": "CONFIRMED",
-        "freshness_tier": "MEDIUM",
-        "check_interval_hours": 12,
-        "first_seen_at": "2026-12-25T18:36:59Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-02T17:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-05T13:25:27Z"
     },
     {
         "id": "evt_premierschoolsexhibitionraipur_sat23jan20",
@@ -196,8 +176,28 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-05T05:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-05T13:25:27Z"
+    },
+    {
+        "id": "evt_raipurglobalsolarexpocgeastindia_fri08jan20",
+        "title": "Raipur – Global Solar Expo CG, East India &amp; Chhattisgarh 2027",
+        "date": "Fri, 08 Jan 2027",
+        "time": "9:30 AM onwards",
+        "venue": "Hukam’s Lalit Mahal, Raipur New Raipur Interchange Serikheri, Raipur",
+        "price": "Book on AllEvents",
+        "source": "AllEvents",
+        "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9lYTNlMzY0ZWQ0ZTc4Y2QxYzczMzI5ODMyZGNiZjViNWJlYjBlMDdlOTY1YjkyNzI3MDc1MGI1MzZiYTU1MTJiLXJpbWctdzEyMDAtaDYyOC1kY2Y4ZjhmOC1nbWlyP3Y9MTc5ODgyMjE3Nw.avif",
+        "link": "https://allevents.in/raipur/raipur-global-solar-expo-cg-east-india-and-chhattisgarh-2027/200031200905007",
+        "category": "Culture",
+        "tag": "week",
+        "description": "Live event at Hukam’s Lalit Mahal, Raipur New Raipur Interchange Serikheri, Raipur: 'Raipur – Global Solar Expo CG, East India &amp; Chhattisgarh 2027'. Get tickets directly on AllEvents.",
+        "verification_status": "CONFIRMED",
+        "freshness_tier": "MEDIUM",
+        "check_interval_hours": 12,
+        "first_seen_at": "2026-12-25T18:36:59Z",
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-03T01:25:27Z"
     },
     {
         "id": "evt_luxurypontoonboatpartyride_mon04jan20",
@@ -216,8 +216,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2027-01-01T17:14:36Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-02T07:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-02T15:25:27Z"
     },
     {
         "id": "evt_tarunsahariyalive_sat09jan20",
@@ -236,8 +236,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-02T17:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-03T01:25:27Z"
     },
     {
         "id": "evt_youthfestival2027_fri22jan20",
@@ -256,8 +256,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2027-01-01T23:26:44Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-05T05:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-05T13:25:27Z"
     },
     {
         "id": "evt_foundersmixerraipur_sat16jan20",
@@ -276,8 +276,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-26T09:39:35Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-02T17:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-03T01:25:27Z"
     },
     {
         "id": "evt_farzimushaira_sun03jan20",
@@ -296,8 +296,8 @@
         "freshness_tier": "HIGH",
         "check_interval_hours": 2,
         "first_seen_at": "2026-12-31T21:16:58Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-02T07:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-02T15:25:27Z"
     },
     {
         "id": "evt_steelpowercementminingnationalex_thu02dec20",
@@ -316,8 +316,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-05T05:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-05T13:25:27Z"
     },
     {
         "id": "evt_oshojainmeregharchaloindiatour_sun07feb20",
@@ -336,8 +336,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-05T05:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-05T13:25:27Z"
     },
     {
         "id": "evt_halkihalkifatibyvikaskushsharma_sat03apr20",
@@ -356,8 +356,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-30T21:10:20Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-05T05:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-05T13:25:27Z"
     },
     {
         "id": "evt_abhishekbhutwanilive_sat06mar20",
@@ -376,8 +376,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-26T21:37:48Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-05T05:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-05T13:25:27Z"
     },
     {
         "id": "evt_boriyakalaplotes_thu04mar20",
@@ -396,8 +396,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-05T05:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-05T13:25:27Z"
     },
     {
         "id": "evt_acereflectraipur_thu10jun20",
@@ -416,8 +416,8 @@
         "freshness_tier": "SPARSE",
         "check_interval_hours": 72,
         "first_seen_at": "2026-12-20T17:07:04Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-05T05:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-05T13:25:27Z"
     },
     {
         "id": "evt_soloco30ftmadhursharma_upcomingev",
@@ -427,7 +427,7 @@
         "venue": "Raipur, Chhattisgarh",
         "price": "Book on AllEvents",
         "source": "AllEvents",
-        "image": "https://cdn-az.allevents.in/events1/banners/14f03690-0531-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dc880838-gmir.jpg?v=1798731876",
+        "image": "https://cdn-az.allevents.in/events3/banners/2b08a520-0694-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dc880838-gmir.jpg?v=1798884384",
         "link": "https://allevents.in/raipur/soloco-30-ft-madhur-sharma/3900031407626416",
         "category": "Shows",
         "tag": "week",
@@ -436,8 +436,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-12-30T21:10:20Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-02T17:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-03T01:25:27Z"
     },
     {
         "id": "evt_11poolofferatunderdoggsraipur_upcomingev",
@@ -456,8 +456,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-02T17:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-03T01:25:27Z"
     },
     {
         "id": "evt_fakeresignationparty_upcomingev",
@@ -476,8 +476,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-02T17:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-03T01:25:27Z"
     },
     {
         "id": "evt_exkishaadi_upcomingev",
@@ -496,8 +496,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-02T17:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-03T01:25:27Z"
     },
     {
         "id": "evt_saturdayglamwithyogeshrawat_upcomingev",
@@ -516,8 +516,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T22:32:52Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-02T17:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-03T01:25:27Z"
     },
     {
         "id": "evt_manchesterunitedvstottenhamhotsp_upcomingev",
@@ -536,8 +536,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-02T17:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-03T01:25:27Z"
     },
     {
         "id": "evt_raaserang_upcomingev",
@@ -556,8 +556,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-06T04:00:29Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-02T17:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-03T01:25:27Z"
     },
     {
         "id": "evt_royalgarbaraipur_upcomingev",
@@ -576,8 +576,8 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2026-10-13T16:51:40Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-02T17:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-03T01:25:27Z"
     },
     {
         "id": "evt_awsiamsecureaccessmanagementinth_sat09jan20",
@@ -596,7 +596,7 @@
         "freshness_tier": "MEDIUM",
         "check_interval_hours": 12,
         "first_seen_at": "2027-01-01T17:14:36Z",
-        "last_verified_at": "2027-01-02T05:45:19Z",
-        "next_check_due": "2027-01-02T17:45:19Z"
+        "last_verified_at": "2027-01-02T13:25:27Z",
+        "next_check_due": "2027-01-03T01:25:27Z"
     }
 ]
